@@ -3,6 +3,13 @@ I wrote this framework to make it easy to implement new creep behavior. Most of 
 * **Missions** are where the majority of your game logic will go: creep behavior, tower behavior, terminal behavior, etc.. These define the processes that you want your creeps to carry out.
 * **Operations** are just a collection of missions. They may do some logic of their own (auto-layout currently happens at the operation level), but mostly they are just a way to organize/spawn missions.
 
+In Part 1 of this tutorial I will define our mission and operation and implement some basic harvesting behavior. In Part 2 we will make our mission more interesting by having it harvest from all the sources in the room and carry the energy away.
+
+## Contents
+
+* Writing your first mission: harvesting energy
+ * Finding/spawning your creeps with headCount()
+
 ## Writing your first mission: harvesting energy
 
 Whenever I want to implement a new game mechanic, I start with writing the creep behavior that I want to support in the mission. After that, working your way backwards to initialize the mission and add it to the operation is a simple matter.
@@ -93,6 +100,10 @@ private harvesterActions(harvester: Creep) {
     }
 }
 ```
+
+This code will have the harvester look for the first source returned by `room.find()`. If it is nearby, harvest. If not, move to the source. We use the function `creep.blindMoveTo(target)` which acts as a wrapper for moveTo. It is "blind" because it doesn't account for other creeps in pathfinding unless the creep gets stuck. You can take look at what is [happening under the hood](https://github.com/bonzaiferroni/bonzAI/blob/master/src/initCreepPrototype.ts#L138) if you are curious.
+
+In the second part of this tutorial we will have it utilize as many sources as there are in the room, and we will also spawn creeps to carry the energy away. Let's keep it simple for now and finish off part 1 by showing how to define our operation and take a look at what our code is doing so far in the simulation.
 
 ## Creating our operation
 
