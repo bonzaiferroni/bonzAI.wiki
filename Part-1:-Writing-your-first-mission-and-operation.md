@@ -13,7 +13,7 @@ In Part 1 of this tutorial I will define our mission and operation and implement
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
 
 ## Defining your first mission: HarvestMission
----
+
 Whenever I want to implement a new game mechanic, I start with writing the creep behavior that I want to support in the mission. After that, working your way backwards to initialize the mission and add it to the operation is a simple matter.
 
 Because your mission extends the abstract class Mission, most IDEs have an option to automatically implement required members, which works really well as a sort of template for getting started. In the gif below I go through the whole process of preparing the file, including writing the constructor.
