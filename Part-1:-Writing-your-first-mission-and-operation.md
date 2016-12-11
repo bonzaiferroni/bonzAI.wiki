@@ -13,7 +13,7 @@ In Part 1 of this tutorial I will define our mission and operation and implement
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
 
 ## Defining your first mission: HarvestMission
-
+---
 Whenever I want to implement a new game mechanic, I start with writing the creep behavior that I want to support in the mission. After that, working your way backwards to initialize the mission and add it to the operation is a simple matter.
 
 Because your mission extends the abstract class Mission, most IDEs have an option to automatically implement required members, which works really well as a sort of template for getting started. In the gif below I go through the whole process of preparing the file, including writing the constructor.
@@ -108,6 +108,7 @@ This code will have the harvester look for the first source returned by `room.fi
 In the second part of this tutorial we will have it utilize as many sources as there are in the room, and we will also spawn creeps to carry the energy away. Let's keep it simple for now and finish off part 1 by showing how to define our operation and take a look at what our code is doing so far in the simulation.
 
 ## Defining your first operation: BaseOperation
+---
 
 We haven't actually told our creep what it should do yet, but lets go ahead and create our operation class and instantiate the mission so that we can see what the code is doing so far.
 
