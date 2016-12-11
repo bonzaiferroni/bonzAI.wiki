@@ -4,6 +4,9 @@
  * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
  * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
+ * [Added your operation to loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
+ * [Instantiating with a flag](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
+* [Conclusion](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#conclusion)
 
 
 ## Defining your first mission: HarvestMission
