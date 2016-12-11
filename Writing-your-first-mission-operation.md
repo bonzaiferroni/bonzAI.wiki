@@ -72,4 +72,4 @@ Although they are beyond the scope of this tutorial, here is some of the other f
 
 Because we are using typescript, we don't have to remember all the arguments required and what order they go in, just let your IDE tell you what goes next:
 
-![typescript features in the IDE](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t00-newFile.gif)
+![typescript features in the IDE](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t01-headCount.gif)
