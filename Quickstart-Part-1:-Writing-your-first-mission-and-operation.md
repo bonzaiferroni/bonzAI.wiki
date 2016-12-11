@@ -3,7 +3,7 @@ I wrote this framework to make it easy to implement new creep behavior. Most of 
 * **Missions** are where the majority of your game logic will go: creep behavior, tower behavior, terminal behavior, etc.. These define the processes that you want your creeps to carry out.
 * **Operations** are just a collection of missions. They may do some logic of their own (auto-layout currently happens at the operation level), but mostly they are just a way to organize/spawn missions.
 
-In this tutorial we will write a mission and operation from scratch. In Part 1 of this tutorial we will define HarvestMission and BaseOperation which will implement basic harvester logic. In Part 2 (coming soon) we will make our HarvestMission more interesting by having it harvest from all the sources in the room and carry the energy away.
+In this tutorial we will write a mission and operation from scratch. In Part 1 we will define HarvestMission and BaseOperation which will implement basic harvester logic. In Part 2 (coming soon) we will make our HarvestMission more interesting by having it harvest from all the sources in the room and carry the energy away.
 
 ### Contents
 
