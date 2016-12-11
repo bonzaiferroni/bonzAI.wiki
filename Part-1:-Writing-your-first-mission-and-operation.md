@@ -5,10 +5,12 @@ I wrote this framework to make it easy to implement new creep behavior. Most of 
 
 In Part 1 of this tutorial I will define our mission and operation and implement some basic harvesting behavior. In Part 2 we will make our mission more interesting by having it harvest from all the sources in the room and carry the energy away.
 
-## Contents
+### Contents
 
-* Writing your first mission: harvesting energy
- * Finding/spawning your creeps with headCount()
+* [Writing your first mission: harvesting energy](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#writing-your-first-mission-harvesting-energy)
+ * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
+ * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
+* [Creating our operation](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#creating-our-operation)
 
 ## Writing your first mission: harvesting energy
 
