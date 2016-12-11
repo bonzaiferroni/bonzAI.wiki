@@ -1,9 +1,9 @@
 ### Contents
 
-* [Defining your first mission: HarvestMission](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#defining-your-first-mission-harvestmission)
- * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
- * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
-* [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
+* [Defining your first mission: HarvestMission](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#defining-your-first-mission-harvestmission)
+ * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
+ * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
+* [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
 
 
 ## Defining your first mission: HarvestMission
