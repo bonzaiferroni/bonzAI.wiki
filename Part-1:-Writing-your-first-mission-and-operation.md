@@ -12,6 +12,7 @@ In Part 1 of this tutorial I will define our mission and operation and implement
  * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
 
+
 ## Defining your first mission: HarvestMission
 
 Whenever I want to implement a new game mechanic, I start with writing the creep behavior that I want to support in the mission. After that, working your way backwards to initialize the mission and add it to the operation is a simple matter.
@@ -107,8 +108,8 @@ This code will have the harvester look for the first source returned by `room.fi
 
 In the second part of this tutorial we will have it utilize as many sources as there are in the room, and we will also spawn creeps to carry the energy away. Let's keep it simple for now and finish off part 1 by showing how to define our operation and take a look at what our code is doing so far in the simulation.
 
+
 ## Defining your first operation: BaseOperation
----
 
 We haven't actually told our creep what it should do yet, but lets go ahead and create our operation class and instantiate the mission so that we can see what the code is doing so far.
 
@@ -142,4 +143,44 @@ export class BaseOperation extends Operation {
 ```
 
 Whereas `Mission` had all four phases, `Operation` only participates in two of those phases, at least at the concrete level. Under the hood, it is also getting called during the `roleCall` and `actions` phases but only to execute the mission functions for every mission that it holds.
+
+As you can see, instantiating our mission is as simple as using the `new` keyword and passing in the operation as an argument, and passing the value returned as an argument to `addMission(mission)`. If we had more than one mission, the creeps for each would get spawned in the order they are added.
+
+### Added your operation to loopHelper.ts
+
+In order to instantiate our operation in the screeps world, we need to add its type to a special function that gets called from `main.ts`. Open up `src/loopHelper.ts` in your IDE/editor and find the OPERATION_CLASSES constant declared near the top, which is a hash object that takes the type as the hash and returns the class as a value. Let's have our operation be of type "base". We simply need to add the line `base: BaseOperation,`. After we are done, our constant in `src/loopHelper.ts` will look something like this:
+
+```typescript
+const OPERATION_CLASSES = {
+    conquest: ConquestOperation,
+    fort: FortOperation,
+    mining: MiningOperation,
+    tran: TransportOperation,
+    keeper: KeeperOperation,
+    demolish: DemolishOperation,
+    raid: RaidOperation,
+    quad: QuadOperation,
+    auto: AutoOperation,
+    flex: FlexOperation,
+    base: BaseOperation, // we just added this line
+};
+```
+
+Make sure your IDE has added the required import. If not, add the following line to the top of the file:
+
+```typescript
+import {BaseOperation} from "./BaseOperation";
+```
+
+This constant gets used in `loopHelper.getOperations()` which gets called from `module.exports.loop` in `main.ts`. That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want.
+
+### Instantiating with a flag
+
+Operations are currently instantiated by placing a flag with a special name. The flag name determines the type of operation and the operation name. The convention used is `type_name`. So if we want name our operation "foobar1", we will use the flagname `base_foobar1` to create and run an instance of our operation in the screep world. Let's take a look at what this looks like in the simulation.
+
+Here are the steps taken in the following gif:
+
+1. Add a couple sources
+2. Add a spawn
+3. Add the flag `base_foobar1`
 
