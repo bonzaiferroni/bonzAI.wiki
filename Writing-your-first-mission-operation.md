@@ -21,12 +21,13 @@ All the logic for spawning creeps is encapsulated in headCount(), which is almos
 
 Lets start out with spawning some creeps to harvest our energy. First we want to create the class member that will hold the array, which we will call `harvesters` and make it of type `Creep[]`.
 
-    export class HarvestMission extends Mission {
-    
-        **harvesters: Creep[];**
-    
-        constructor(operation: Operation) {
-            super(operation, "harvest");
-        }
-    
+```typescript
+export class HarvestMission extends Mission {
+
+    harvesters: Creep[];
+
+    constructor(operation: Operation) {
+        super(operation, "harvest");
     }
+}
+```
