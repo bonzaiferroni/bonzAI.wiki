@@ -73,3 +73,59 @@ Although they are beyond the scope of this tutorial, here is some of the other f
 Because we are using typescript, we don't have to remember all the arguments required and what order they go in, just let your IDE tell you what goes next:
 
 ![typescript features in the IDE](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t01-headCount.gif)
+
+### Adding creep behavior in missionActions()
+
+Let's make our harvesters find a source and start harvesting. We can put this behavior in the `missionActions` function. Instead of throwing all the code directly in the function block, I usually stick with the convention of defining a separate `roleActions(creep)` function for every role that I am using. Here is what it will look like:
+
+```typescript
+missionActions() {
+    for (let harvester of this.harvesters) { this.harvesterActions(harvester) }
+}
+
+private harvesterActions(harvester: Creep) {
+    let source = this.room.find<Source>(FIND_SOURCES)[0];
+    if (harvester.pos.isNearTo(source)) {
+        harvester.harvest(source);
+    }
+    else {
+        harvester.blindMoveTo(source);
+    }
+}
+```
+
+## Creating our operation
+
+We haven't actually told our creep what it should do yet, but lets go ahead and create our operation class and instantiate the mission so that we can see what the code is doing so far.
+
+We can create our operation class and generate the required members to provide us with a template, this same way we did with mission. Here is what we are about to write:
+
+```typescript
+import {Operation} from "./Operation";
+import {Empire} from "./Empire";
+import {OperationPriority} from "./constants";
+import {HarvestMission} from "./HarvestMission";
+export class BaseOperation extends Operation {
+
+    // create our constructor (this is boilerplate and will be nearly the same for every operation)
+    constructor(flag: Flag, name: string, type: string, empire: Empire) {
+        super(flag, name, type, empire);
+        this.priority = OperationPriority.OwnedRoom
+    }
+
+    initOperation() {
+        // instantiate our mission
+        this.addMission(new HarvestMission(this))
+    }
+
+    finalizeOperation() {
+    }
+
+    invalidateOperationCache() {
+    }
+
+}
+```
+
+Whereas `Mission` had all four phases, `Operation` only participates in two of those phases, at least at the concrete level. Under the hood, it is also getting called during the `roleCall` and `actions` phases but only to execute the mission functions for every mission that it holds.
+
