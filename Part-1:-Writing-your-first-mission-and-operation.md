@@ -170,13 +170,11 @@ const OPERATION_CLASSES = {
 };
 ```
 
-Make sure your IDE has added the required import. If not, add the following line to the top of the file:
+This constant gets used in `loopHelper.getOperations()` which gets called from `module.exports.loop` in `main.ts`. Make sure your IDE has added the required import. If not, add the following line to the top of the file:
 
 ```typescript
 import {BaseOperation} from "./BaseOperation";
 ```
-
-This constant gets used in `loopHelper.getOperations()` which gets called from `module.exports.loop` in `main.ts`. That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want.
 
 ### Instantiating with a flag
 
@@ -188,3 +186,8 @@ Here are the steps taken in the following gif:
 2. Add a spawn
 3. Add the flag `base_foobar1`
 
+![Instantiating foobar1](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t02-foobar1.gif)
+
+## Conclusion
+
+That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want just by placing a flag. In the next part we will make our mission more useful by carrying the energy back to the spawn. We will also spawn creeps to harvest each source in the room.
