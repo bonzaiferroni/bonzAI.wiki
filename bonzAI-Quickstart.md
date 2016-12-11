@@ -7,5 +7,5 @@ In this tutorial we will write a mission and operation from scratch. In Part 1 o
 
 ### Contents
 
-* [Part 1: Writing your first mission and operation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1%3A-Writing-your-first-mission-and-operation/_edit)
+* [Part 1: Writing your first mission and operation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation)
 * Part 2: Making HarvestMission better (Coming Soon)
