@@ -51,7 +51,8 @@ export class HarvestMission extends Mission {
 
     invalidateMissionCache() {
     }
-}```
+}
+```
 
 Lets start out with spawning some creeps to harvest our energy. First we want to create the class member that will hold the array, which we will call `harvesters` and make it of type `Creep[]`.
 
