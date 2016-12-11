@@ -170,7 +170,7 @@ const OPERATION_CLASSES = {
 };
 ```
 
-This constant gets used in `loopHelper.getOperations()` which gets called from `module.exports.loop` in `main.ts`. Make sure your IDE has added the required import. If not, add the following line to the top of the file:
+This constant gets used in `loopHelper.getOperations()` which gets called from `module.exports.loop` in `main.ts`. Make sure your IDE has added the required import. If not, add the following line to the top of `src/loopHelper.ts`:
 
 ```typescript
 import {BaseOperation} from "./BaseOperation";
@@ -178,7 +178,7 @@ import {BaseOperation} from "./BaseOperation";
 
 ### Instantiating with a flag
 
-Operations are currently instantiated by placing a flag with a special name. The flag name determines the type of operation and the operation name. The convention used is `type_name`. So if we want name our operation "foobar1", we will use the flagname `base_foobar1` to create and run an instance of our operation in the screep world. Let's take a look at what this looks like in the simulation.
+Operations are currently instantiated by placing a flag with a special name. The flag name determines the type of operation and the operation name. The convention used is `type_name`. So if we want to name our operation "foobar1", we will use the flagname `base_foobar1` to create and run an instance of our operation in the screep world. Let's take a look at what this looks like in the simulation.
 
 Here are the steps taken in the following gif:
 
@@ -191,3 +191,9 @@ Here are the steps taken in the following gif:
 ## Conclusion
 
 That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want just by placing a flag. In the next part we will make our mission more useful by carrying the energy back to the spawn. We will also spawn creeps to harvest each source in the room.
+
+Here are the finished files used in this tutorial, for your reference:
+
+* [/src/HarvestMission.ts](https://github.com/bonzaiferroni/bonzAI/blob/Tutorial/src/HarvestMission.ts)
+* [/src/BaseOperation.ts](https://github.com/bonzaiferroni/bonzAI/blob/Tutorial/src/BaseOperation.ts)
+* [/src/loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/blob/Tutorial/src/loopHelper.ts)
