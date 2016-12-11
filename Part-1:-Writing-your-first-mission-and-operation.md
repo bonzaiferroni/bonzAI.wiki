@@ -129,6 +129,8 @@ export class BaseOperation extends Operation {
     }
 
     initOperation() {
+        // this line tells our operation where to spawn from
+        this.spawnGroup = this.empire.getSpawnGroup(this.flag.room.name);
         // instantiate our mission
         this.addMission(new HarvestMission(this))
     }
@@ -144,7 +146,9 @@ export class BaseOperation extends Operation {
 
 Whereas `Mission` had all four phases, `Operation` only participates in two of those phases, at least at the concrete level. Under the hood, it is also getting called during the `roleCall` and `actions` phases but only to execute the mission functions for every mission that it holds.
 
-As you can see, instantiating our mission is as simple as using the `new` keyword and passing in the operation as an argument, and passing the value returned as an argument to `addMission(mission)`. If we had more than one mission, the creeps for each would get spawned in the order they are added.
+The first line in initOperation() tells our creeps where to spawn from. Each operation holds a reference to an instance of `Empire`, which does all the organization for our various rooms. It knows which rooms we can spawn from. In this case, the obvious choice is to spawn from the room that holds the operation flag (more on this flag below).
+
+As you can see on the next line, instantiating our mission is as simple as using the `new` keyword and passing in the operation as an argument, and passing the value returned as an argument to `addMission(mission)`. If we had more than one mission, the creeps for each would get spawned in the order they are added.
 
 ### Added your operation to loopHelper.ts
 
