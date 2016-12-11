@@ -10,3 +10,23 @@ Whenever I want to implement a new game mechanic, I start with writing the creep
 Because your mission extends the abstract class Mission, most IDEs have an option to automatically implement required members, which works really well as a sort of template for getting started. In the gif below I go through the whole process of preparing the file, including writing the constructor.
 
 ![creating a new mission template](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t00-newFile.gif)
+
+You can pass any information that you want into a mission constructor, but the one required parameter is the Operation that is instantiating it. I'll show you what this looks like in Operation later on. You are also passing the name of the mission into the constructor for Mission. Since all your operations are exposed to global, you can access your mission object through the console with the following command: `opName.missions.harvest`
+
+If you are curious how Mission continues with you instantiation, you can find it [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L26).
+
+### Finding/spawning your creeps with headCount()
+
+All the logic for spawning creeps is encapsulated in headCount(), which is almost always called in the _**roleCall**_ phase. In the Screeps official tutorial code, you found your creeps by filtering Game.creeps, and when the length of the array returned was less than your desired count, it spawned another one. Our headCount() basically does the same thing, but in a more CPU-friendly way. If you'd like a look under the hood, you can find the function [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L79).
+
+Lets start out with spawning some creeps to harvest our energy. First we want to create the class member that will hold the array, which we will call `harvesters` and make it of type `Creep[]`.
+
+    export class HarvestMission extends Mission {
+    
+        **harvesters: Creep[];**
+    
+        constructor(operation: Operation) {
+            super(operation, "harvest");
+        }
+    
+    }
