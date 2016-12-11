@@ -63,6 +63,13 @@ protected headCount(roleName: string, getBody: () => string[], max: number, opti
 
 This signature tells us that we want to start by passing in the name of our role, the body, and the number we need. One thing that might be unexpected is the use of the [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) with the `getBody` variable. This allows us to only run the code necessary to build the body when we actually need it (when we are spawning a new creep). This saves us just a little bit of CPU per mission, which really adds up when you start to have hundreds of missions running at the same time.
 
-We won't go into the options that are available, but you can use these options to do things like boost your creeps, pre-spawn them to be ready to go when the last creep dies, and a lot of other great stuff.
+Although they are beyond the scope of this tutorial, here is some of the other features of headCount:
 
-If you have more than one spawn in the room, headCount will automatically make use of every spawn available. 
+* If you have more than one spawn in the room, headCount will automatically make use of every spawn available. 
+* Define which boosts your creeps will need (HeadCountOptions)
+* Pre-spawn your creeps so that they are ready to go when a currently-spawned creep times out
+* Travel waypoints before getting to work
+
+Because we are using typescript, we don't have to remember all the arguments required and what order they go in, just let your IDE tell you what goes next:
+
+![typescript features in the IDE](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/t00-newFile.gif)
