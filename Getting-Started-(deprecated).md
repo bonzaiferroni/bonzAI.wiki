@@ -24,7 +24,7 @@ This framework will initialize your memory, so from a fresh game state there sho
 
 ## Initializing owned-rooms and remote harvest rooms
 
-The aim for kittenClub is to be entirely automated, but there is always a frontier of decisions that haven't yet been delegated to the AI. One of these is which rooms you want to operate. To engage own roomed behavior, you will place an operation flag in the room, specifically FortOperation. The convention for operation flags is `operationType_operationName`, where `operationName` a unique identifier to help you remember. I recommend geographical names of cities or countries, as this is a more useful mnemonic than simply using the roomName, and it is less likely to get confused (opName is a distinct variable from roomName, so having them be the same might interfere with debugging).
+The aim for bonzAI is to be entirely automated, but there is always a frontier of decisions that haven't yet been delegated to the AI. One of these is which rooms you want to operate. To engage own roomed behavior, you will place an operation flag in the room, specifically FortOperation. The convention for operation flags is `operationType_operationName`, where `operationName` a unique identifier to help you remember. I recommend geographical names of cities or countries, as this is a more useful mnemonic than simply using the roomName, and it is less likely to get confused (opName is a distinct variable from roomName, so having them be the same might interfere with debugging).
 
 ### FortOperation
 
@@ -49,7 +49,7 @@ MiningOperation and FortOperation require no further setup to function using def
 
 ### KeeperOperation
 
-KeeperOperation is really where kittenClub starts to shine. These are hosted by rooms RCL7 or greater that are situated near a Source Keeper room. They work very similarly to a MiningOperation, but will also spawn a "trapper" to eradicate Source Keepers that are guarding the resources. An instance of KeeperOperation will bootstrap using the following flag name: `keeper_opName`. 
+KeeperOperation is really where bonzAI starts to shine. These are hosted by rooms RCL7 or greater that are situated near a Source Keeper room. They work very similarly to a MiningOperation, but will also spawn a "trapper" to eradicate Source Keepers that are guarding the resources. An instance of KeeperOperation will bootstrap using the following flag name: `keeper_opName`. 
 
 Although KeeperOperation can function without further setup, it is possible that you will want to specify the order that the trapper visits the lairs. This can be done by constructing an ordered array using flag names. The flagnames will use the following convention: `opName_lair:0`, `opName_lair:1`, `opName_lair:2`, `opName_lair:3`. (The use of the colon is actually a convention that we are deprecating, other flagNames that serve this purpose will just use an additional underscore like with waypoints: `opName_waypoints_0`). When these flags are used, the trapper will visit only the designated lairs in the designated order. This can be used to exclude lairs from the rotation, by only using 1-3 lair flags. 
 
