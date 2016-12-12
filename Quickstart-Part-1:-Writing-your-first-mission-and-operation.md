@@ -191,7 +191,11 @@ Here are the steps taken in the following gif:
 
 ## Conclusion
 
-That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want just by placing a flag. In the next part we will make our mission more useful by carrying the energy back to the spawn. We will also spawn creeps to harvest each source in the room.
+That's it! Now your code is directly linked to the game loop, and will get instantiated anytime/anywhere you want just by placing a flag. It will instantiate a new operation for each flag that matches the pattern `base_opName`. So if you want to control another room, you could place another flag: `base_foobar2`. 
+
+Look at the OPERATION_CLASSES variable we modified above. Each of those corresponds to a different operation that I've already written. For example, if you want to remote harvest from a room, you can simply drop the flag `mining_remote1` in the room. It will find the nearest room with a spawn and a storage and begin spawning creeps to do the work. All the necessary road/container construction is bootstrapped from simply placing that flag. 
+
+In the next part we will make our mission more useful by carrying the energy back to the spawn. We will also spawn creeps to harvest each source in the room.
 
 Here are the finished files used in this tutorial, for your reference:
 
