@@ -114,8 +114,6 @@ In the second part of this tutorial we will have it utilize as many sources as t
 
 ## Defining your first operation: BaseOperation
 
-We haven't actually told our creep what it should do yet, but lets go ahead and create our operation class and instantiate the mission so that we can see what the code is doing so far.
-
 We can create our operation class and generate the required members to provide us with a template, this same way we did with mission. Here is what we are about to write:
 
 ```typescript
