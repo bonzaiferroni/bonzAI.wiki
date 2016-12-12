@@ -11,7 +11,7 @@ In this tutorial we will write a mission and operation from scratch. In Part 1 w
  * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
  * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
- * [Adding your operation to loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
+ * [Adding your operation to loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#adding-your-operation-to-loophelperts)
  * [Instantiating with a flag](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
 * [Conclusion](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#conclusion)
 
