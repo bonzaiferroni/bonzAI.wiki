@@ -11,7 +11,7 @@ In this tutorial we will write a mission and operation from scratch. In Part 1 w
  * [Finding/spawning your creeps with headCount()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#findingspawning-your-creeps-with-headcount)
  * [Adding creep behavior in missionActions()](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#adding-creep-behavior-in-missionactions)
 * [Defining your first operation: BaseOperation](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#defining-your-first-operation-baseoperation)
- * [Added your operation to loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
+ * [Adding your operation to loopHelper.ts](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
  * [Instantiating with a flag](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#instantiating-with-a-flag)
 * [Conclusion](https://github.com/bonzaiferroni/bonzAI/wiki/Quickstart-Part-1:-Writing-your-first-mission-and-operation#conclusion)
 
@@ -149,9 +149,9 @@ Whereas `Mission` had all four phases, `Operation` only participates in two of t
 
 The first line in initOperation() tells our creeps where to spawn from. Each operation holds a reference to an instance of `Empire`, which does all the organization for our various rooms. It knows which rooms we can spawn from. In this case, the obvious choice is to spawn from the room that holds the operation flag (more on this flag below).
 
-As you can see on the next line, instantiating our mission is as simple as using the `new` keyword and passing in the operation as an argument, and passing the value returned as an argument to `addMission(mission)`. If we had more than one mission, the creeps for each would get spawned in the order they are added.
+As you can see on the next line, instantiating our mission is as simple as using the `new` keyword and passing in the operation as an argument. The value returned is passed as an argument to `addMission(mission)`. If we had more than one mission, the creeps for each would get spawned in the order they are added.
 
-### Added your operation to loopHelper.ts
+### Adding your operation to loopHelper.ts
 
 In order to instantiate our operation in the screeps world, we need to add its type to a special function that gets called from `main.ts`. Open up `src/loopHelper.ts` in your IDE/editor and find the OPERATION_CLASSES constant declared near the top, which is a hash object that takes the type as the hash and returns the class as a value. Let's have our operation be of type "base". We simply need to add the line `base: BaseOperation,`. After we are done, our constant in `src/loopHelper.ts` will look something like this:
 
