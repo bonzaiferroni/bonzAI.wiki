@@ -26,13 +26,13 @@ Because your mission extends the abstract class Mission, most IDEs have an optio
 
 You can pass any information that you want into a mission constructor, but the one required parameter is the Operation that is instantiating it. I'll show you what this looks like in Operation later on. You are also passing the name of the mission into the constructor for Mission. Since all your operations are exposed to global, you can access your mission object through the console with the following command: `opName.missions.harvest`
 
-If you are curious how Mission continues with the instantiation, you can find it [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L26).
+If you are curious how Mission continues with the instantiation, you can find it [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/ai/missions/Mission.ts#L26).
 
 ### Finding/spawning your creeps with headCount()
 
 If you implemented all your required members like in the gif above, you will now see your phase functions: initMission, roleCall, missionActions, and finalizeMission. They get called every tick in the order you see here. Lets ignore initMission for now and go directly on to roleCall. 
 
-All the logic for spawning creeps is encapsulated in headCount(), which is almost always called in the _**roleCall**_ phase. In the Screeps official tutorial code, you found your creeps by filtering Game.creeps. When the length of the array returned was less than your desired count, it spawned another one. Our headCount() basically does the same thing, but in a more CPU-friendly way. If you'd like a look under the hood, you can find the function [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L79).
+All the logic for spawning creeps is encapsulated in headCount(), which is almost always called in the _**roleCall**_ phase. In the Screeps official tutorial code, you found your creeps by filtering Game.creeps. When the length of the array returned was less than your desired count, it spawned another one. Our headCount() basically does the same thing, but in a more CPU-friendly way. If you'd like a look under the hood, you can find the function [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/ai/missions/Mission.ts#L102).
 
 Here is what we are about to write:
 
@@ -107,7 +107,7 @@ private harvesterActions(harvester: Creep) {
 }
 ```
 
-This code will have the harvester look for the first source returned by `room.find()`. If it is nearby, harvest. If not, move to the source. We use the function `creep.blindMoveTo(target)` which acts as a wrapper for moveTo. It is "blind" because it doesn't account for other creeps in pathfinding unless the creep gets stuck. You can take look at what is [happening under the hood](https://github.com/bonzaiferroni/bonzAI/blob/master/src/initCreepPrototype.ts#L138) if you are curious.
+This code will have the harvester look for the first source returned by `room.find()`. If it is nearby, harvest. If not, move to the source. We use the function `creep.blindMoveTo(target)` which acts as a wrapper for moveTo. It is "blind" because it doesn't account for other creeps in pathfinding unless the creep gets stuck. You can take look at what is [happening under the hood](https://github.com/bonzaiferroni/bonzAI/blob/master/src/prototypes/initCreepPrototype.ts#L138) if you are curious.
 
 In the second part of this tutorial we will have it utilize as many sources as there are in the room, and we will also spawn creeps to carry the energy away. Let's keep it simple for now and finish off part 1 by showing how to define our operation and take a look at what our code is doing so far in the simulation.
 
