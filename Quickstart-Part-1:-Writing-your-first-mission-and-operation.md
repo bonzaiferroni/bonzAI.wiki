@@ -26,7 +26,7 @@ Because your mission extends the abstract class Mission, most IDEs have an optio
 
 You can pass any information that you want into a mission constructor, but the one required parameter is the Operation that is instantiating it. I'll show you what this looks like in Operation later on. You are also passing the name of the mission into the constructor for Mission. Since all your operations are exposed to global, you can access your mission object through the console with the following command: `opName.missions.harvest`
 
-If you are curious how Mission continues with you instantiation, you can find it [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L26).
+If you are curious how Mission continues with the instantiation, you can find it [here](https://github.com/bonzaiferroni/bonzAI/blob/master/src/Mission.ts#L26).
 
 ### Finding/spawning your creeps with headCount()
 
