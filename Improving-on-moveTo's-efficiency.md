@@ -88,11 +88,18 @@ I wanted to push the limit of how far these functions could go. I decided to mak
 
 Like a true Don Quixote, `moveTo` was happy to path right into Tav's rooms, die, and do it all over again.
 
-I was very happy to see how far travelTo could take a creep, and without a single waypoint. The result here was a bit skewed because `moveTo` decided to take a 10 minute break in the middle. Despite this, the average was still quite a bit lower for `travelTo`.
+![test 4 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance1200-graph.png)
+
+I was very happy to see how far travelTo could take a creep, and without a single waypoint. The result here was a bit skewed because `moveTo` decided to take a 10 minute break in the middle due to an oversight in how I was spawning them. Despite this, the average was still quite a bit lower for `travelTo`.
 
 # Conclusions
 
 I'm sure there are still many ways to improve upon `travelTo`, but I'm very encouraged by the results so far.  I may continue to use moveTo for short distances (like a spawn-refiller creep), and slowly transition the rest of my creeps to `travelTo`. 
+
+Here are the main observations that held up between tests:
+* similar pathfinding costs for short distances, possibly some pathfinding savings due to using `findRoute`
+* `travelTo` had slightly lower overhead per tick when disregarding pathfinding costs, `blindMoveTo` seem to hover at around .28 per tick and `travelTo` at around .25 per tick. 
+* highly preferable success rate in getting to the destination with `travelTo`
 
 Overall, I don't actually expect this to make much of a difference for my total CPU use. The most typical case is the medium distance test, which was pretty darn close if you ignore that outlier. The real advantage is in the increased control we get from doing our own pathfinder search.
 
