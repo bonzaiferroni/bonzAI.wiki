@@ -32,11 +32,24 @@ if (creepName === "travelTo") {
 
 ![test 1](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s73-pathfinderTest.gif)
 
+My hypothesis was that the difference would be more apparent with longer paths. To test this, I started out with something short.
+
 ![test 1 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance20-graph.png)
 
 As the graph shows, for shorter distances, moveTo is still looking pretty good. I'd be willing to bet that for very short distances, it is even better. 
 
-The graph below shows the extra costs in travelTo. `findAllowedRooms` is my function that calls findRoute to narrow down which rooms are used. `serializePath` converts the path from an array of RoomPositions to a string. `pathSearch` tracks the cost of `Pathfinder.search`, and `addStructures` tracks the cost of modifying the cost matrix. These all happen on the same tick, I'm actually not sure why they appear to be on different ticks (must be an artifact of my profiler code). The nice thing is that they only need to be called once, so the general pathfinding/stuck algorithm seems to work.
+The lower graph breaks down the costs involved with travelTo. `findAllowedRooms` is my function that calls findRoute to narrow down which rooms are used. `serializePath` converts the path from an array of RoomPositions to a string. `pathSearch` tracks the cost of `Pathfinder.search`, and `addStructures` tracks the cost of modifying the cost matrix. These all happen on the same tick, I'm actually not sure why they appear to be on different ticks (must be an artifact of my profiler code). The nice thing is that they only need to be called once, so the general pathfinding/stuck algorithm seems to work.
+
+For the remaining graphs, I've only included the upper graph, since the lower graph follows the same pattern for each test.
 
 ## Medium distances: path length ~50
 
+![test 2](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance50-map.png)
+
+This test corresponds to the typical remove harvesting case. The circle is where they started and the square is where they ended up.
+
+![test 2 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance50-graph.png)
+
+This graph might be a little misleading. The big spike was probably some garbage-collection event. If you exclude that outlier, they are still pretty fairly matched in efficiency. I'm not 100% sure on this, but I believe moveTo might do an additional pathfinding call for each new room it enters, which is why you see it peaking above near the end.
+
+##
