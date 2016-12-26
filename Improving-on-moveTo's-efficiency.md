@@ -1,11 +1,13 @@
-The default function for moving creeps around is highly versatile and fairly efficient with the parameters. It can be difficult to improve upon. I've been using the same moveTo function pretty much since I started screepin'. I've tried to write one from scratch a couple times and I've had a difficult time beating it. There are at least a few reasons for why it is efficient, but I won't get bogged down with that here.
+The default function for moving creeps around is highly versatile and fairly efficient with the parameters. It can be difficult to improve upon. I've been using the same `moveTo` function pretty much since I started screepin'. I've tried to write one from scratch a couple times and I've had a difficult time beating it. There are at least a few reasons for why it is efficient, but I won't get bogged down with that here.
 
-All that being said, eventually you'll outgrow moveTo. There are reasons to use your own Pathfinder.search call beyond CPU. For example, moveTo seems to have certain "bermuda triangles" where the pathfinding straight-up fails, most likely because `maxRooms` was reached too soon. I've been unable to use moveTo to travel long distances is to implement a waypoint system. 
+All that being said, eventually you'll outgrow `moveTo`. There are reasons to use your own `Pathfinder.search` call beyond CPU. For example, `moveTo` seems to have certain "bermuda triangles" where the pathfinding straight-up fails, most likely because `maxRooms` was reached too soon. I've been unable to use `moveTo` to travel long distances is to implement a waypoint system. 
 
 Waypoints seem like they should be unnecessary, so I took another stab at writing my own function. The result was something that was finally worthy to be used instead of `moveTo`. Here is what made a difference this time around:
 
-* **findRoute**: To keep creeps from traveling into hostile rooms and to narrow down which rooms should be used for the search, I am using Game.map.findRoute. This means a better chance of finding a complete path
-* **serialization**: 
+* **findRoute**: To keep creeps from traveling into hostile rooms and to narrow down which rooms should be used for the search, I am using `Game.map.findRoute`. This means a better chance of finding a complete path
+* **serialization**: I use a very similar path value to the one used by `moveTo`, it is just a string of directions.
+
+Both functions can be located in my code by searching for `travelTo` (found within `Empire.ts`) and `blindMoveTo` (found within `initCreepPrototype.ts`).
 
 # The tests
 
@@ -60,7 +62,7 @@ This graph might be a little misleading. The big spike was probably some garbage
 
 ![test 3 lost](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-lost.png)
 
-In this test they ended up taking two different paths. I believe this is because moveTo got an incomplete path at first and went in the wrong direction. It actually never made it to the destination, it kept going back and forth between to paths and eventually suicided by going into tav's room.
+In this test they ended up taking two different paths (the green circle is `moveTo`, and the yellow circle is `travelTo`). I believe this is because moveTo got an incomplete path at first and went in the wrong direction. It actually never made it to the destination, it kept going back and forth between to paths and eventually suicided by going into Tav's room.
 
 ![test 3 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-graph.png)
 
@@ -76,3 +78,12 @@ Finally we have some interesting differences. This test took place over a much l
 
 Another noteworthy observation from the graph above, `travelTo`'s single pathfinding cost was half that of `moveTo`'s. I believe this is because findRoute is starting to pay off cpu-wise.
 
+## Very long distances: Path length ~1200
+
+![test 4 map](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance1200-map.png)
+
+I wanted to push the limit of how far these functions could go. I decided to make the destination room one of TheGeneral's remote harvest rooms. TheGeneral wrote all the A* pathfinding code being used, the real magic behind `Pathfinder.search`, so it seems like a fitting place to end up. I realized the moveTo would probably not do so well with avoiding enemy rooms.
+
+![fate of blindy](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s74-fateOfBlindy.gif)
+
+Like a true Don Quixote, `moveTo` was happy to path right into Tav's rooms, die, and do it all over again.
