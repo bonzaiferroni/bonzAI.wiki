@@ -87,3 +87,13 @@ I wanted to push the limit of how far these functions could go. I decided to mak
 ![fate of blindy](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s74-fateOfBlindy.gif)
 
 Like a true Don Quixote, `moveTo` was happy to path right into Tav's rooms, die, and do it all over again.
+
+I was very happy to see how far travelTo could take a creep, and without a single waypoint. The result here was a bit skewed because `moveTo` decided to take a 10 minute break in the middle. Despite this, the average was still quite a bit lower for `travelTo`.
+
+# Conclusions
+
+I'm sure there are still many ways to improve upon `travelTo`, but I'm very encouraged by the results so far.  I may continue to use moveTo for short distances (like a spawn-refiller creep), and slowly transition the rest of my creeps to `travelTo`. 
+
+Overall, I don't actually expect this to make much of a difference for my total CPU use. The most typical case is the medium distance test, which was pretty darn close if you ignore that outlier. The real advantage is in the increased control we get from doing our own pathfinder search.
+
+I'm still not caching any paths between creeps. I have a feeling that the only time this pays off is when more than one creep needs to use a given path at the same time. Pathfinder is relatively if it doesn't need to be used very often, and I'm worried about the overhead of serializing/deserializing memory. I'd love to hear what other folks are doing and how they are squeezing more CPU out of path-caching.
