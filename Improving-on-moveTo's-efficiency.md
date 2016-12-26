@@ -52,4 +52,27 @@ This test corresponds to the typical remove harvesting case. The circle is where
 
 This graph might be a little misleading. The big spike was probably some garbage-collection event. If you exclude that outlier, they are still pretty fairly matched in efficiency. I'm not 100% sure on this, but I believe moveTo might do an additional pathfinding call for each new room it enters, which is why you see it peaking above near the end.
 
-##
+## Long distances: Path length ~400
+
+![test 3](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-map.png)
+
+`travelTo` is winning so far, but not by much. This longer test is where it should shine. Not only should it be more efficient, but it has a better chance of finding a good path. 
+
+![test 3 lost](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-lost.png)
+
+In this test they ended up taking two different paths. I believe this is because moveTo got an incomplete path at first and went in the wrong direction. It actually never made it to the destination, it kept going back and forth between to paths and eventually suicided by going into tav's room.
+
+![test 3 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-graph.png)
+
+Finally we have some interesting differences. This test took place over a much longer time period, and we can see `moveTo` needs to repath quite a few more times whereas `travelTo` only needs to path once. The trade-off is that `travelTo` saves a much longer value to memory. Take a look at the memory objects used for each function:
+
+![moveto memory](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/moveTo-memory.png)
+
+`moveTo` keeps a much shorter path value in memory (up to 50). 
+
+![travelTo memory](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/travelTo-memory.png)
+
+`travelTo`'s path can be quite long, I believe the maximum would be determined by the highest possible maxRooms value (16), which would be 800 characters (as the crow flies).
+
+Another noteworthy observation from the graph above, `travelTo`'s single pathfinding cost was half that of `moveTo`'s. I believe this is because findRoute is starting to pay off cpu-wise.
+
