@@ -62,7 +62,7 @@ This graph might be a little misleading. The big spike was probably some garbage
 
 ![test 3 lost](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-lost.png)
 
-In this test they ended up taking two different paths (the green circle is `moveTo`, and the yellow circle is `travelTo`). I believe this is because moveTo got an incomplete path at first and went in the wrong direction. It actually never made it to the destination, it kept going back and forth between to paths and eventually suicided by going into Tav's room.
+In this test they ended up taking two different paths (the green circle is `moveTo`, and the yellow circle is `travelTo`). I believe this is because moveTo got an incomplete path at first and went in the wrong direction. It actually never made it to the destination, it kept going back and forth between two paths and eventually suicided by going into Tav's room.
 
 ![test 3 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance400-graph.png)
 
