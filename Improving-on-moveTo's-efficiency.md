@@ -11,7 +11,7 @@ Both functions can be located in my code by searching for "[travelTo](https://gi
 
 # The tests
 
-I've spawned two creeps named blindMoveTo and travelTo. There only behavior is to approach a flag that I am manually placing. 
+I've spawned two creeps named blindMoveTo and travelTo. Their only behavior is to approach a flag that I am manually placing. 
 
 ```typeScript
 if (creepName === "blindMoveTo") {
