@@ -48,7 +48,7 @@ For the remaining graphs, I've only included the upper graph, since the lower gr
 
 ![test 2](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance50-map.png)
 
-This test corresponds to the typical remove harvesting case. The circle is where they started and the square is where they ended up.
+This test corresponds to the typical remote harvesting case. The circle is where they started and the square is where they ended up.
 
 ![test 2 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance50-graph.png)
 
