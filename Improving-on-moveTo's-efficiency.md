@@ -7,7 +7,7 @@ Waypoints seem like they should be unnecessary, so I took another stab at writin
 * **findRoute**: To keep creeps from traveling into hostile rooms and to narrow down which rooms should be used for the search, I am using `Game.map.findRoute`. This means a better chance of finding a complete path
 * **serialization**: I use a very similar path value to the one used by `moveTo`, it is just a string of directions.
 
-Both functions can be located in my code by searching for `travelTo` (found within `Empire.ts`) and `blindMoveTo` (found within `initCreepPrototype.ts`).
+Both functions can be located in my code by searching for "[travelTo](https://github.com/bonzaiferroni/bonzAI/search?utf8=%E2%9C%93&q=travelTo)" (found within `Empire.ts`) and "[blindMoveTo](https://github.com/bonzaiferroni/bonzAI/search?utf8=%E2%9C%93&q=blindMoveTo&type=Code)" (found within `initCreepPrototype.ts`).
 
 # The tests
 
