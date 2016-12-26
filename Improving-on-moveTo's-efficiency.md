@@ -90,7 +90,7 @@ Like a true Don Quixote, `moveTo` was happy to path right into Tav's rooms, die,
 
 ![test 4 graph](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/distance1200-graph.png)
 
-I was very happy to see how far travelTo could take a creep, and without a single waypoint. The result here was a bit skewed because `moveTo` decided to take a 10 minute break in the middle due to an oversight in how I was spawning them. Despite this, the average was still quite a bit lower for `travelTo`.
+I was very happy to see how far travelTo could take a creep, and without a single waypoint. The result here was a bit skewed because `moveTo` decided to take a 10 minute break in the middle due to an oversight in how I was spawning them. Since it didn't even make it half way to the finish before meeting an unfortunate fate in Tav's room, it was disqualified. Despite this, the average was still quite a bit lower for `travelTo`.
 
 # Conclusions
 
