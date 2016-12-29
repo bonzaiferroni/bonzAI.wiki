@@ -9,26 +9,26 @@ My solution is to allow players to tell bonzAI to leave it alone. It will monito
 
 Apart from `safe` and `danger`, players can also be regarded as `allies` and `enemies`, which have similar effects but the values are determined internally.
 
-Example console command:
+#### Example console command:
 ```javascript
 Game.rooms[myRoomName].terminal.send("energy", 111, "E22S17", "safe");
 ```
 
 ## What to expect
-#### Default status
+### Default status
 Having the default status doesn't necessarily mean you are in danger. With this status, bonzAI would only attack in the following two cases:
 1. Your room is a linear distance of 1 from bonzAI
 2. Your territory is in range and preferable above all other possible expansions
 
 The 2nd condition isn't even coded yet, but eventually bonzAI will do analysis of nearby rooms and decide where it wants to settle next based on the density of energy sources and mineral type. 
 
-#### Safe status
+### Safe status
 bonzAI will not attack, even for expansion reasons. The only way it would attack is if you earn a place on the enemy list. This isn't coded yet, but here is what I have in mind.
 1. You attack an owned or reserved room
 2. You settle in a place that bonzAI has indicated in the controller message that it intends to settle there
 
-#### Danger status
+### Danger status
 This isn't coded yet, but it will be a way to inform the AI that you actually want to PvP. This will probably be most useful on a private server where you want to have a more aggressive opponent.
 
-#### In any case
+### In any case
 I've only recently converted my raiding code to something that can be fully automated. Even monitored raids often do not go as planned, to it be completely automatic is bound to be tricky and full of bugs. It is my hope that my neighbors will not add themselves to the safe list but will engage with the AI in this way. I do not mind losing rooms and will enjoy it whatever the outcome.
