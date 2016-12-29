@@ -35,4 +35,6 @@ bonzAI will not attack, even for expansion reasons. The only way it would attack
 This isn't coded yet, but it will be a way to inform the AI that you actually want to PvP. This will probably be most useful on a private server where you want to have a more aggressive opponent.
 
 ### In any case
-I've only recently converted my raiding code to something that can be fully automated. Even monitored raids often do not go as planned, for it be completely automatic is bound to be tricky and full of bugs. It is my hope that my neighbors will not add themselves to the safe list but will engage with the AI in this way. I do not mind losing rooms and will enjoy it whatever the outcome.
+I've only recently converted my raiding code to something that can be fully automated. Even monitored raids often do not go as planned, for it be completely automatic is bound to be tricky and full of bugs. I personally would not be worried about being one of my neighbors with default status.
+
+It is my hope that my neighbors will not add themselves to the safe list but will engage with the AI in this way. I do not mind losing rooms and will enjoy it whatever the outcome.
