@@ -25,7 +25,8 @@ Having the default status doesn't necessarily mean you are in danger. With this 
 The 2nd condition isn't even coded yet, but eventually bonzAI will do analysis of nearby rooms and decide where it wants to settle next based on the density of energy sources and mineral type. 
 
 ### Safe status
-bonzAI will not attack, even for expansion reasons. The only way it would attack is if you earn a place on the enemy list. This isn't coded yet, but here is what I have in mind.
+bonzAI will not attack, even for expansion reasons. The only way it would attack is if you earn a place on the enemy list. This isn't coded yet, but here is what I have in mind:
+
 1. You attack an owned or reserved room
 2. You settle in a place that bonzAI has indicated in the controller message that it intends to settle there
 
