@@ -9,6 +9,11 @@ My solution is to allow players to tell bonzAI to leave it alone. It will monito
 
 Apart from `safe` and `danger`, players can also be regarded as `allies` and `enemies`, which have similar effects but the values are determined internally.
 
+Example console command:
+```javascript
+Game.rooms[myRoomName].terminal.send("energy", 111, "E22S17", "safe");
+```
+
 ## What to expect
 #### Default status
 Having the default status doesn't necessarily mean you are in danger. With this status, bonzAI would only attack in the following two cases:
