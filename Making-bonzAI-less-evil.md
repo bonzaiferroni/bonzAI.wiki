@@ -16,6 +16,8 @@ Apart from `safe` and `danger`, players can also be regarded as `allies` and `en
 Game.rooms[myRoomName].terminal.send("energy", 111, "E22S17", "safe");
 ```
 
+![gif example](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s75-safeList.gif)
+
 ## What to expect
 ### Default status
 Having the default status doesn't necessarily mean you are in danger. With this status, bonzAI would only attack in the following two cases:
