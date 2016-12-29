@@ -19,6 +19,7 @@ Game.rooms[myRoomName].terminal.send("energy", 111, "E22S17", "safe");
 ## What to expect
 ### Default status
 Having the default status doesn't necessarily mean you are in danger. With this status, bonzAI would only attack in the following two cases:
+
 1. Your room is a linear distance of 1 from bonzAI
 2. Your territory is in range and preferable above all other possible expansions
 
