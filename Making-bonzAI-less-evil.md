@@ -2,7 +2,7 @@ As a player I've always had most fun in PvP when both sides were willing partici
 
 How will bonzAI know who is a willing participant? Well really, it can't. Perhaps it can at least know who is an _unwilling_ participant, and using heartless robot logic assume all others are willing.
 
-My solution is to allow players to tell bonzAI to leave them alone. It will monitor all incoming market transactions and look for transaction amount of `111`. When it finds one, it will check the description for a message. At the moment the messages it understands messages that consist of the following strings:
+My solution is to allow players to tell bonzAI to leave them alone. It will monitor all incoming market transactions and look for transaction amount of `111`. When it finds one, it will check the description for a message. At the moment the messages it understands the following strings:
 
 * **"safe"**: This informs bonzAI that you do not wish to be attacked, and it will respect that.
 * **"removeSafe"**: This will remove you from the safe list, which returns you to the default status.
