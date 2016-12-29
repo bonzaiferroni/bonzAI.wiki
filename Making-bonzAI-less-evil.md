@@ -1,6 +1,6 @@
 As a player I've always had most fun in PvP when both sides were willing participants, and so I'd like to program a way for this to happen. 
 
-How will bonzAI know who is a willing participant? Well really, it can't. But perhaps it can at least know who is an _unwilling_ participant, and using heartless robot logic assume all others are willing.
+How will bonzAI know who is a willing participant? Well really, it can't. Perhaps it can at least know who is an _unwilling_ participant, and using heartless robot logic assume all others are willing.
 
 My solution is to allow players to tell bonzAI to leave it alone. It will monitor all incoming market transactions and look for transaction amount of 111. When it finds one, it will check the description for a message. At the moment the messages it understands messages that consist of the following strings:
 
