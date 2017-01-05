@@ -4,7 +4,7 @@ This is the room I used as a test-case and also the type of situation I wanted t
 
 ![test case](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s76-zombie1.gif)
 
-## ZombieMission.ts ([link](https://github.com/bonzaiferroni/bonzAI/blob/4657d5e21782930abc49b407b38401a0a00cb13d/src/ai/missions/ZombieMission.ts))
+## ZombieMission.ts ([link](https://github.com/bonzaiferroni/bonzAI/blob/master/src/ai/missions/ZombieMission.ts))
 ### "braaaains..."
 My solution was to fight fire with fire and code some zombies of my own. These creeps will be slow and stupid. The pseudocode in a nutshell:
 ```
@@ -104,3 +104,39 @@ The first zombie didn't do so hot. In true Zombie style, he completely ignored m
 
 I started to suspect that (gasp) there was a bug in my code. I won't lie, it took me about 30 minutes to find that issue, I was stumped. It turns out it was something really simple, I calculated a path but then forgot to have the creep take that path instead of its default path.
 
+### Doing better
+
+This gif demonstrates the intended behavior so far:
+
+![zombie report](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s79-zombie4.gif)
+
+This ended up being a simple but effective algorithm when used in the right case. Given enough time, this code will successfully clear a large proportion of rooms, particularly rooms owned by zombie players. It turns out that Dadou's walls are at 19m hits, so in that case it might actually be better to use a quicker solution. I expect ZombieOperation to take 1-2 days to take down the room. I'll update this when it is complete to let you know how long it actually took.
+
+There are definitely a lot of ways this could be improved. It might be worthwhile to give the zombie some teeth for attacking defender creeps. Perhaps it could be toothless by default and teeth can be added as necessary. 
+
+### Back-to-back action
+It would be good to enjoy zombies in the same way as episodes of _It's Always Sunny In Philidelphia_ on Netflix. And by that I mean one right after the other. 
+
+![back to back](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s78-zombie3.gif)
+
+As you can see, the the previous zombie times out right as the next one arrives. It can do this by just taking note of how many ticks it has left when it first arrives at the room:
+
+```typescript
+if (!zombie.memory.setPrespawn && zombie.pos.isNearTo(fallback)) {
+    zombie.memory.setPrespawn = true;
+    this.memory.prespawn = 1500 - zombie.ticksToLive;
+}
+```
+
+We can use that value with our general purpose spawning function (`mission.headCount`). It can accept a prespawn value as an optional argument:
+
+```typescript
+this.zombies = this.headCount("zombie", this.getBody, max, {
+        memory: {boosts: this.getBoosts(), safeCount: 0},
+        prespawn: this.memory.prespawn, // <--- used here
+        skipMoveToRoom: true,
+        blindSpawn: true
+});
+```
+
+Doing this begins spawning the next creep that many ticks early (accounting for creep spawn time as well).
