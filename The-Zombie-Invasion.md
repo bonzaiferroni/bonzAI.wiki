@@ -1,9 +1,10 @@
 With bonzAI picking its own harvest rooms now, it was time to deal with the case where a potential harvest room is already inhabited. I already have code for a more decisive raid where tower damage is healed even at close range, rather than trying to drain the tower. In quite a few cases, these players will be inactive, a.k.a. "zombies", who won't put up much of a fight. I thought it worthwhile to try to write code that better scales to this situation.
 
 This is the room I used as a test-case and also the type of situation I wanted to be able to handle with this code:
+
 ![test case](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s76-zombie1.gif)
 
-## ZombieOperation.ts [link]()
+## ZombieMission.ts ([link](https://github.com/bonzaiferroni/bonzAI/blob/4657d5e21782930abc49b407b38401a0a00cb13d/src/ai/missions/ZombieMission.ts))
 ### "braaaains..."
 My solution was to fight fire with fire and code some zombies of my own. These creeps will be slow and stupid. The pseudocode in a nutshell:
 ```
@@ -15,7 +16,8 @@ if health is below threshold
 ```
 I also wanted tower-draining behavior to emerge from this pattern, having the creep utilize the exit mechanic to assist with healing. When a creep is standing an exit, it is in the room only every other tick, effectively halving the damage received. So I added this to the creep logic:
 ```
-if standing on the exit for the enemy room, wait for at least 10 consecutive ticks with full health before stepping into the room
+if standing on the exit for the enemy room
+    wait for at least 10 consecutive ticks with full health
 ```
 
 ### Making an entrance
@@ -37,6 +39,18 @@ let bestExit = _(exitPositions)
     .sortBy((p: RoomPosition) => -_.sum(towers, (t: Structure) => p.getRangeTo(t)))
     .head();
 matrix.set(bestExit.x, bestExit.y, 1);
+
+let expectedDamage = 0;
+for (let tower of towers) {
+    let range = bestExit.getRangeTo(tower);
+    expectedDamage += helper.towerDamageAtRange(range);
+}
+expectedDamage /= 2;
 ```
 
-Here is the room that I am using for testing:
+Using this algorithm, my code reported the following:
+![zombie report](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/zombieReport.png)
+
+This position is in the upper right exit of the room. If you want to check out what the matrix looks like, I uploaded [the portion that describes the exits](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/zombieMatrix.png). I also put the storage in there so that my zombies don't plow through a full storage.
+
+### Troubleshooting
