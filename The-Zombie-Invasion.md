@@ -83,8 +83,9 @@ Based on these costs, our zombie should at least be smart enough not to waste hi
 I use the `expectedDamage` value I calculated before to decide how to build my creeps and what boosts to use. If the value is 0 (no towers), it builds a very small creep that doesn't get boosted. Anything above that, it will build a 50-part creep that can move once every other tick. The number of heal parts used scales with the amount of damage. Here is an example for a situation where the expected damage is less than 240:
 ```typescript
 if (this.memory.expectedDamage <= 240) {
-    let healCount = Math.ceil(this.memory.expectedDamage / 12);
-    let dismantleCount = 33 - healCount;
+    let healCount = Math.ceil(this.memory.expectedDamage / HEAL_POWER);
+    let moveCount = 17; // move once every other tick
+    let dismantleCount = MAX_CREEP_SIZE - healCount - moveCount;
     return this.configBody({[WORK]: dismantleCount, [MOVE]: 17, [HEAL]: healCount })
 }
 ```
