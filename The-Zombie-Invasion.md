@@ -95,11 +95,12 @@ There should also be a time limit to ZombieOperation, if it hasn't made progress
 
 Finally, there should be an algorithm where `expectedDamage` is increased if a zombie dies an early death. This will handle situations where defense creeps are being spawned. A zombie can take a look at nearby creeps and add the damage it would be getting from attack parts it finds within a range of 1 and ranged attack parts it finds within a range of 3.
 
-### Troubleshooting
+## Testing
+### Off to a rocky start
 
 The first zombie didn't do so hot. In true Zombie style, he completely ignored my pathfinding cost matrix and picked his own entrance. Dadou's 12-gauge Remington towers made short work of him.
 
 ![zombie report](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s77-zombie2.gif)
 
-This was due to a silly bug where I calculated a path but then forgot to have the creep take that path instead of its default path. I won't lie, it took me about 30 minutes to find that issue, I was stumped.
+I started to suspect that (gasp) there was a bug in my code. I won't lie, it took me about 30 minutes to find that issue, I was stumped. It turns out it was something really simple, I calculated a path but then forgot to have the creep take that path instead of its default path.
 
