@@ -152,3 +152,7 @@ Everything goes as planned, except for the fact that it just stands next to the 
 This ended up being a simple but effective algorithm when used in the right case. Given enough time, this code will successfully clear a large proportion of rooms, particularly rooms owned by zombie players. It turns out that Dadou's walls are at 19m hits, so in that case it might actually be better to use a quicker solution. I expect ZombieOperation to take 1-2 days to take down the room. I'll update this when it is complete to let you know how long it actually took.
 
 There are definitely a lot of ways this could be improved. It might be worthwhile to give the zombie some teeth for attacking defender creeps. Perhaps it could be toothless by default and teeth can be added as necessary. 
+
+How would you improve this algorithm? I've [posted this on reddit]() to allow for a discussion. 
+
+_If you enjoyed this article, you might consider checking out the one I wrote about [moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency)_
