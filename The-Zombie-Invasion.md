@@ -145,7 +145,7 @@ Because my first test case stands to take a little while, I decided to try it ou
 
 I used the opportunity to add a bit of code that would have it first see if a path to the spawn is possible, and use whatever entrance accommodates that path.
 
-Everything goes as planned, except for the fact that it just stands next to the spawn awkwardly at the end. This is because I forgot to actually add that code (^_^'''), it was just a couple more lines.
+Everything goes as planned, except for the fact that it just stands next to the spawn awkwardly at the end. This is because I forgot to actually add that code `(^_^''')`, it was just a couple more lines.
 
 ## Conclusions
 
