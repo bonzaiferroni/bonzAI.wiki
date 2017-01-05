@@ -24,7 +24,7 @@ if standing on the exit for the enemy room
 Tower damage is [graded by distance](http://support.screeps.com/hc/en-us/articles/208437105-StructureTower), certain exits will be preferable above others based on their average distance to towers in the room. My solution was to look at every exit in the room and figure out how much damage it would receive, and picking the lowest one. I'd ensure my zombies would use this exit by blocking off all the other exits in the `CostMatrix`.
 
 Here is my first attempt to construct such a matrix:
-```
+```typescript
 let exitPositions: RoomPosition[] = [];
 for (let x = 0; x < 50; x ++) {
     for (let y = 0; y < 50; y++) {
@@ -53,4 +53,53 @@ Using this algorithm, my code reported the following:
 
 This position is in the upper right exit of the room. If you want to check out what the matrix looks like, I uploaded [the portion that describes the exits](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/zombieMatrix.png). I also put the storage in there so that my zombies don't plow through a full storage.
 
+### The path of least resistance
+
+In addition to using the safest entrance, it would be good to have our zombie take the best path, only attacking walls as necessary and going for the weakest walls. A simple and effective algorithm for describing these costs is to find the wall with the most hits and grade all walls based on the number of hits they have relative to that wall.
+```typescript
+let walls = this.room.findStructures<Structure>(STRUCTURE_WALL)
+    .concat(this.room.findStructures<Structure>(STRUCTURE_RAMPART));
+if (walls.length > 0) {
+    let highestHits = _(walls).sortBy("hits").last().hits;
+    for (let wall of walls) {
+        matrix.set(wall.pos.x, wall.pos.y, Math.ceil(wall.hits * 10 / highestHits) * 10)
+    }
+}
+```
+Using our test room as an example, here is what the costs would look like near the entrance our zombie has picked:
+
+![zombie matrix 2](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/zombieMatrix2.png)
+
+Here is the portion of the room that the matrix is describing:
+
+![zombie matrix 2](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/zombieEntrance.png)
+
+The 1 is where the zombie will enter the room. All f values represent `0xff` which means they are describing positions we want to be impassible. These are the exits we've blocked off and the storage. The other non-0 values are describing the walls. Most are 9 and one is an 8. The 8 is the wall that the zombies have been attacking. Our algorithm will actually make these values something like 80 or 90, but I wanted to make the matrix more readable.
+
+Based on these costs, our zombie should at least be smart enough not to waste his time running into a wall.
+
+### Building the creeps
+
+I use the `expectedDamage` value I calculated before to decide how to build my creeps and what boosts to use. If the value is 0 (no towers), it builds a very small creep that doesn't get boosted. Anything above that, it will build a 50-part creep that can move once every other tick. The number of heal parts used scales with the amount of damage. Here is an example for a situation where the expected damage is less than 240:
+```typescript
+if (this.memory.expectedDamage <= 240) {
+    let healCount = Math.ceil(this.memory.expectedDamage / 12);
+    let dismantleCount = 33 - healCount;
+    return this.configBody({[WORK]: dismantleCount, [MOVE]: 17, [HEAL]: healCount })
+}
+```
+
+At 240 `expectedDamage` this would build a creep with 13 work, 17 move, and 20 heal parts. Any more than that and the configuration would switch based on how much can be healed with boosted tough and heal parts. At greater than 1600 damage it will just disable the operation and call in the bigger guns (RaidOperation.ts). 
+
+There should also be a time limit to ZombieOperation, if it hasn't made progress within 10000 ticks or so, it should uprade to RaidOperation.ts. as well.
+
+Finally, there should be an algorithm where `expectedDamage` is increased if a zombie dies an early death. This will handle situations where defense creeps are being spawned. A zombie can take a look at nearby creeps and add the damage it would be getting from attack parts it finds within a range of 1 and ranged attack parts it finds within a range of 3.
+
 ### Troubleshooting
+
+The first zombie didn't do so hot. In true Zombie style, he completely ignored my pathfinding cost matrix and picked his own entrance. Dadou's 12-gauge Remington towers made short work of him.
+
+![zombie report](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s77-zombie2.gif)
+
+This was due to a silly bug where I calculated a path but then forgot to have the creep take that path instead of its default path. I won't lie, it took me about 30 minutes to find that issue, I was stumped.
+
