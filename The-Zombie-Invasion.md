@@ -155,4 +155,4 @@ There are definitely a lot of ways this could be improved. It might be worthwhil
 
 How would you improve this algorithm? I've [posted this on reddit]() to allow for a discussion. 
 
-_If you enjoyed this article, you might consider checking out the one I wrote about [moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency)_
+_If you enjoyed this article, you might consider checking out the one I wrote about [moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency). All my code is public here in this github repository if you want to have a look around. If you haven't yet tried [Screeps](screeps.com), do it!_
