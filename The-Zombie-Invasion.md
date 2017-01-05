@@ -110,10 +110,6 @@ This gif demonstrates the intended behavior so far:
 
 ![zombie report](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s79-zombie4.gif)
 
-This ended up being a simple but effective algorithm when used in the right case. Given enough time, this code will successfully clear a large proportion of rooms, particularly rooms owned by zombie players. It turns out that Dadou's walls are at 19m hits, so in that case it might actually be better to use a quicker solution. I expect ZombieOperation to take 1-2 days to take down the room. I'll update this when it is complete to let you know how long it actually took.
-
-There are definitely a lot of ways this could be improved. It might be worthwhile to give the zombie some teeth for attacking defender creeps. Perhaps it could be toothless by default and teeth can be added as necessary. 
-
 ### Back-to-back action
 It would be good to enjoy zombies in the same way as episodes of _It's Always Sunny In Philidelphia_ on Netflix. And by that I mean one right after the other. 
 
@@ -140,3 +136,19 @@ this.zombies = this.headCount("zombie", this.getBody, max, {
 ```
 
 Doing this begins spawning the next creep that many ticks early (accounting for creep spawn time as well).
+
+### Another test case
+
+Because my first test case stands to take a little while, I decided to try it out on another room. 
+
+![test case 2](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s80-zombie5.gif)
+
+I used the opportunity to add a bit of code that would have it first see if a path to the spawn is possible, and use whatever entrance accommodates that path.
+
+Everything goes as planned, except for the fact that it just stands next to the spawn awkwardly at the end. This is because I forgot to actually add that code (^_^'''), it was just a couple more lines.
+
+## Conclusions
+
+This ended up being a simple but effective algorithm when used in the right case. Given enough time, this code will successfully clear a large proportion of rooms, particularly rooms owned by zombie players. It turns out that Dadou's walls are at 19m hits, so in that case it might actually be better to use a quicker solution. I expect ZombieOperation to take 1-2 days to take down the room. I'll update this when it is complete to let you know how long it actually took.
+
+There are definitely a lot of ways this could be improved. It might be worthwhile to give the zombie some teeth for attacking defender creeps. Perhaps it could be toothless by default and teeth can be added as necessary. 
