@@ -164,4 +164,4 @@ There are a lot of ways this could be improved. It might be worthwhile to give t
 
 How would you improve this algorithm? I've [posted this on reddit](https://www.reddit.com/r/screeps/comments/5m9j3z/bonzai_the_zombie_invasion/?st=ixkxrwck&sh=1418180c) to allow for a discussion. 
 
-_If you enjoyed this article, you might consider checking out the one I wrote about [moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency). All my code is public here in this github repository if you want to have a look around. If you haven't yet tried [Screeps](screeps.com), do it!_
+_If you enjoyed this article, you might consider checking out the one I wrote about [moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency). All my code is public here in this github repository if you want to have a look around. If you haven't yet tried [Screeps](https://screeps.com/), do it!_
