@@ -148,6 +148,14 @@ I used the opportunity to add a bit of code that would have it first see if a pa
 
 Everything goes as planned, except for the fact that it just stands next to the spawn awkwardly at the end when it should have been dismantling. This is because I forgot to actually add that code `(^_^''')`, it was just a couple more lines.
 
+### Two zombies are better than one
+
+So far my zombie's motto has been _A Horde of One_. This will do a decent job when towers are empty, but even just a couple sources in the room are enough to keep at least one tower stocked part of the time. My new test room had a 500k rampart over the spawn, so it was going to take a little more gnawing to get through. To address this situation, I experimented with adding more than one zombie.
+
+![a horde of two](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s81-zombie6.gif)
+
+This turned out to be a pretty good tactic. One zombie gets to be target practice while the other takes down the spawn. That safe mode came about 1 tick too late, probably triggered by destroying a rampart/wall in the room. 
+
 ## Conclusions
 
 This ended up being a simple but effective algorithm when used in the right case. Given enough time, this code will successfully clear a large proportion of rooms, particularly rooms owned by zombie players. It turns out that the first room's walls are at 19m hits, so in that case it might actually be better to use a quicker solution. I expect ZombieOperation to take 1-2 days to take down the room. I'll update this when it is complete to let you know how long it actually took. Even zombie players can get notifications and come back to safe-mode and ruin your picnic.
