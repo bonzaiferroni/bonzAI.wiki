@@ -11,7 +11,7 @@ Traveler is a general-purpose tool for moving your creeps around.
 
 # Installation
 
-1. Download [Traveler.ts](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e) or [Traveler.js](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e). 
+1. Download [Traveler.ts](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e) or [Traveler.js](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e). Semperrabbit has also [forked this gist](https://gist.github.com/semperrabbit/b44afff8f409fdad39c349aa1a7772db) and provided a javascript version with more customization.
 2. Add a require statement to `main.js`: 
  * `var Traveler = require('Traveler');` (in the sim or some private servers you might need to use `'Traveler.js'`)
 3. Check out suggestions in the footer for implementing the functions (e.g., adding to creep prototype).
@@ -47,7 +47,7 @@ property | type | description
 `obstacles` | Object[] | Array of objects with property `{pos: RoomPosition}` that represent positions to avoid.
 `roomCallback` | function | Callback function that accepts two arguments, roomName (string) and ignoreCreeps (boolean) and returns a CostMatrix or boolean. Used for overriding the default `PathFinder` callback. If it returns `false`, that room will be excluded. If it returns a matrix, it will be used in place of the default matrix. If it returns undefined the default matrix will be used instead.
 `routeCallback` | function | Callback function that accepts one argument, roomName (string) and returns a number representing the foundRoute value that roomName. Used for overriding the `findRoute` callback. If it returns a number that value will be used to influence the route. If it returns undefined it will use the default value.
-`returnPosition` | boolean | Return the RoomPosition that is being moved to when outcome === OK. Can be used to "look ahead".
+`returnPosition` | boolean | Return the RoomPosition that is being moved to when `outcome === OK`. Can be used to "look ahead".
 `restrictDistance` | number | Limits the range the findRoute will search. Default is 16.
 `useFindRoute` | boolean | Can be used to force or prohibit the use of findRoute. If `undefined` it will use findRoute only for paths that span a larger number of rooms (linear distance >2).
 `maxOps` | number | Limits the ops (CPU) that PathFinder will use. Limit is 20000. (~20 CPU)
