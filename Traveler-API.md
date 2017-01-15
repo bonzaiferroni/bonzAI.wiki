@@ -44,4 +44,5 @@ Move creep to `goal`.
  * `routeCallback?: (roomName: string) => number` Callback function for overriding the `findRoute` callback. If it returns a number that value will be used to influence the route. If it returns undefined it will use the default value.
  * `returnPosition?: boolean` Return the RoomPosition that is being moved to when outcome === OK. Can be used to "look ahead".
  * `restrictDistance?: number` Limits the range the findRoute will search. Default is 16.
+ * `useFindRoute?: boolean` Can be used to force or prohibit the use of findRoute. If `undefined` it will use findRoute only for paths that span a larger number of rooms (linear distance >2).
  * `maxOps?: number` Limits the ops (CPU) that PathFinder will use. Limit is 20000. (~20 CPU)
