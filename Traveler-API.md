@@ -13,7 +13,7 @@ Traveler is a general-purpose tool for moving your creeps around.
 
 1. Download [Traveler.ts](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e) or [Traveler.js](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e). 
 2. Add a require statement to `main.js`: 
- * `var Traveler = require('Traveler.js');`
+ * `var Traveler = require('Traveler');` (in the sim or some private servers you might need to use `'Traveler.js'`)
 3. Check out suggestions in the footer for implementing the functions (e.g., adding to creep prototype).
 
 #### Performance considerations
