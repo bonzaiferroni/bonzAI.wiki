@@ -9,7 +9,20 @@ Traveler is a general-purpose tool for moving your creeps around.
 * Ignores creeps in pathing by default which allows for fewer PathFinder calls and single-lane creep movement
 * Detects hostile rooms and will [path around them once discovered](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency#long-distances-path-length-400)
 * Effective [long-range pathing](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency#very-long-distances-path-length-1200) 
-* Lots of options (read below)
+* [Lots of options]()
+
+# Installation
+
+1. Download [Traveler.ts](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e) or [Traveler.js](https://gist.github.com/bonzaiferroni/bbbbf8a681f071dc13759da8a1be316e). 
+2. Add a require statement to `main.js`: 
+`var Traveler = require('Traveler.js');`
+3. Check out suggestions in the footer for implementing the functions (e.g., adding to creep prototype).
+
+#### Performance considerations
+1. `travelTo` creates a new object in creep memory, `_travel`, which is analogous to the object used by `moveTo()` for caching the creeps path. For this reason, it will save memory to use either `travelTo()` or `moveTo()` with a given creep, but not both.
+2. As with any algorithm where creeps aren't a consideration for pathing by default, you'll have best results when their path has a low chance of including immobile creeps. My creeps rarely reach the "stuck threshold" because I take extra considerations to keep the roads clear. 
+
+# API
 
 ## `travelTo(creep, goal, options?)`
 
