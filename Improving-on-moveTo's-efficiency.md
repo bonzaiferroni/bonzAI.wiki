@@ -24,7 +24,7 @@ if (creepName === "blindMoveTo") {
 if (creepName === "travelTo") {
     if (!creep.pos.inRangeTo(testFlag, 1)) {
         profiler.start("travelTo");
-        emp.travelTo(creep, testFlag);
+        traveler.travelTo(creep, testFlag);
         profiler.end("travelTo");
     }
 }
