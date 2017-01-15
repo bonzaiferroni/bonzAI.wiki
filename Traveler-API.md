@@ -11,7 +11,7 @@ Traveler is a general-purpose tool for moving your creeps around.
 * Effective [long-range pathing](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency#very-long-distances-path-length-1200) 
 * Lots of options (read below)
 
-## travelTo(creep, goal, options?)
+## `travelTo(creep, goal, options?)`
 
 Move creep to `goal`.
 
