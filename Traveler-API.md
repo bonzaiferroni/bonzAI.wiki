@@ -47,10 +47,10 @@ property | type | description
 `obstacles` | Object[] | Array of objects with property `{pos: RoomPosition}` that represent positions to avoid.
 `roomCallback` | function | Callback function that accepts two arguments, roomName (string) and ignoreCreeps (boolean) and returns a CostMatrix or boolean. Used for overriding the default `PathFinder` callback. If it returns `false`, that room will be excluded. If it returns a matrix, it will be used in place of the default matrix. If it returns undefined the default matrix will be used instead.
 `routeCallback` | function | Callback function that accepts one argument, roomName (string) and returns a number representing the foundRoute value that roomName. Used for overriding the `findRoute` callback. If it returns a number that value will be used to influence the route. If it returns undefined it will use the default value.
-`returnPosition` | boolean | Return the RoomPosition that is being moved to when `outcome === OK`. Can be used to "look ahead".
+`returnData` | Object | If an empty object literal is provided, the RoomPosition being moved to will be assigned to `returnData.nextPos`.
 `restrictDistance` | number | Limits the range the findRoute will search. Default is 16.
 `useFindRoute` | boolean | Can be used to force or prohibit the use of findRoute. If `undefined` it will use findRoute only for paths that span a larger number of rooms (linear distance >2).
-`maxOps` | number | Limits the ops (CPU) that PathFinder will use. Limit is 20000. (~20 CPU)
+`maxOps` | number | Limits the ops (CPU) that PathFinder will use. Default is 20000. (~20 CPU)
 
 # Changelog
 01-15-2017
