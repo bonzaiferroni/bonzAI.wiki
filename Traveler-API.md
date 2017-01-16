@@ -51,3 +51,9 @@ property | type | description
 `restrictDistance` | number | Limits the range the findRoute will search. Default is 16.
 `useFindRoute` | boolean | Can be used to force or prohibit the use of findRoute. If `undefined` it will use findRoute only for paths that span a larger number of rooms (linear distance >2).
 `maxOps` | number | Limits the ops (CPU) that PathFinder will use. Limit is 20000. (~20 CPU)
+
+# Changelog
+01-15-2017
+* Eliminated option `returnPosition` and added `returnData`
+* Fixed bug where preferHighway would not produce the intended results
+* Fixed bug where ignoreCreep behavior was reversed and creeps could not get unstuck 
