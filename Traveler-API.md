@@ -53,6 +53,10 @@ property | type | description
 `maxOps` | number | Limits the ops (CPU) that PathFinder will use. Default is 20000. (~20 CPU)
 
 # Changelog
+
+01-17-2017
+* Fixed bug in code that determines whether a room is SK from roomname
+
 01-15-2017
 * Eliminated option `returnPosition` and added `returnData`
 * Fixed bug where preferHighway would not produce the intended results
