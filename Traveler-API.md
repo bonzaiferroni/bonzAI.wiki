@@ -56,6 +56,7 @@ property | type | description
 
 * The `roomCallback` option will accept an argument `matrix: CostMatrix` rather than `ignoreCreeps: boolean`. This parameter will provide the matrix that would have been used, which you can add to, discard and use a new one, or return `false` to disqualify that particular room.
 * A function for using the same algorithm with a pre-generated path, and a function to pre-generate paths.
+* A new property, `movingTraget`, which will check the new position of the destination if it has changed and add to the path rather than generate a whole new path.
 
 # Changelog
 
