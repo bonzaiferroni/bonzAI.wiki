@@ -54,7 +54,7 @@ property | type | description
 
 # Upcoming changes
 
-* The `roomCallback` option will accept a matrix argument rather than an `ignoreCreeps` boolean. This parameter will provide the matrix that would have been used, which you can add to, discard and use a new one, or return false to disqualify that particular room.
+* The `roomCallback` option will accept an argument `matrix: CostMatrix` rather than `ignoreCreeps: boolean`. This parameter will provide the matrix that would have been used, which you can add to, discard and use a new one, or return `false` to disqualify that particular room.
 * A function for using the same algorithm with a pre-generated path, and a function to pre-generate paths.
 
 # Changelog
