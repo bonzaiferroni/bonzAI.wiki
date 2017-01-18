@@ -1,6 +1,6 @@
 _This code is still being tested. If you are using it, let me know if you run into any problems._
 
-Traveler is a general-purpose tool for moving your creeps around. 
+Traveler is a general-purpose tool for moving your creeps around. Feel free to fork and use in other projects.
 
 ####Features:
 * Efficient path-caching and CPU-use (you can see how it compares with `creep.moveTo()` [here](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency))
@@ -51,6 +51,11 @@ property | type | description
 `restrictDistance` | number | Limits the range the findRoute will search. Default is 16.
 `useFindRoute` | boolean | Can be used to force or prohibit the use of findRoute. If `undefined` it will use findRoute only for paths that span a larger number of rooms (linear distance >2).
 `maxOps` | number | Limits the ops (CPU) that PathFinder will use. Default is 20000. (~20 CPU)
+
+# Upcoming changes
+
+* The `roomCallback` option will accept a matrix argument rather than an `ignoreCreeps` boolean. This parameter will provide the matrix that would have been used, which you can add to, discard and use a new one, or return false to disqualify that particular room.
+* A function for using the same algorithm with a pre-generated path, and a function to pre-generate paths.
 
 # Changelog
 
