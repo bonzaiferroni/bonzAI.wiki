@@ -65,11 +65,18 @@ abstract initOperation();
 
 Missions are added to `operation.missions` within the `initOperation()` function (see code block above for example). Then, each `mission.initMission()` function gets executed in the order it was added. These are surrounded by try/catch blocks, so that when code fails it will fail gracefully. You needn't worry about errors in one mission causing other operations/missions to cease functioning.
 
+### `Agent` class
+Previously, the majority of creep behavior was defined in functions that were added to the `Creep` prototype. This practice creates a bit of overhead with typescript workflow, as it is necessary to define each type modification in the `custom.d.ts` file. To make things a little smoother I introduced the Agent class and moved all the prototype functions there. It acts as a mission-aware wrapper for your creeps, and I've found it nicer to work with. As such, `mission.headCount()` now returns an array of Agent objects rather than Creep objects.
+
+### `Guru` class
+For better encapsulation, missions are generally unaware of other missions belonging to the same operation. The downside is that some data is relevant to more than one mission, and it would be handy to have a way to share this data and provide a means of coordination where it is useful. To fill this gap, I've created a `Guru` base class and a few classes that extend it. 
+For example, `DefenseGuru` (which keeps track of invaders) is instantiated in `ControllerOperation`'s init phase and passed through the constructor to any Mission that can find that data useful. For example, `DefenseMission` uses it to send defender creeps at player invaders and `MasonMission` will eventually use it to give wall-builders unique behavior during attacks. Similarly, I've written a `RaidGuru` class that is used by several mission types.
+
 ### Overview of concrete classes
 
 This repository includes all the missions/operations that make up the bonzaiferroni AI. Players looking to write a completely original AI can simply take the framework and write their own concrete classes that extend Operation and Mission. 
 
-The following is a summary of the Operations/missions you can find in this repository:
+The following is a non-comprehensive list of the Operations/missions you can find in this repository:
 
 #### Operations
 
