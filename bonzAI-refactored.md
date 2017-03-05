@@ -28,3 +28,9 @@ I've overhauled the following:
 * **`RadarMission` functionality now in `WorldMap`** - To reduce redundancy in Observer use, I've coordinated all remote room scanning needs in `WorldMap`
 * **Overhauled resource balancing between rooms** - Previously I used a function called `tradeMonkey()` to try and pair surpluses and shortages. I am still doing this general idea but I've simplified the algorithm and improved the efficiency. There should be a lot less energy wasted in non-optimal resource balancing. This code can be found in `TradeNetwork`.
 * **Phasing out swap-mining** It has been a while since I used swap-mining functionality and so I've removed a lot of code that is relevant just for the sake of simplification. I might bring this back, it is a good energy sink. The devs talked about nerfing the ability to abandon/claim rooms, so I haven't focused on it.
+
+### Legacy version still available
+Because the previous state of the code-base was pretty reliable/stable, I saved it in a branch labeled `version1` in case anyone needs it. I have no idea how to do proper versioning, tips are welcome!
+
+### Final thoughts
+I hope this code is useful. I've heard from people who are using the code and this always makes my day. If you do use the code on the MMO server, I really recommending going through and modifying it where you see fit or just doing an autopsy and taking out the parts you like to use in your own code. There are folks who (understandably) hold less restraint when it comes to attacking players that they think haven't earned their standing by using an existing AI like mine or TooAngel's. The auto-layout pattern has become very recognizable!
