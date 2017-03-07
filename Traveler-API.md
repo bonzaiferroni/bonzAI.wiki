@@ -56,14 +56,17 @@ property | type | description
 
 * The `roomCallback` option will accept an argument `matrix: CostMatrix` rather than `ignoreCreeps: boolean`. This parameter will provide the matrix that would have been used, which you can add to, discard and use a new one, or return `false` to disqualify that particular room.
 * A function for using the same algorithm with a pre-generated path, and a function to pre-generate paths.
-* A new property, `movingTraget`, which will check the new position of the destination if it has changed and add to the path rather than generate a whole new path.
+* A new property, `movingTarget`, which will check the new position of the destination if it has changed and add to the path rather than generate a whole new path.
 
 # Changelog
 
-01-17-2017
+2017-03-06
+* Fixed a bug where pathfinder gets needlessly called when using `options.range` (thanks helam!)
+
+2017-01-17
 * Fixed bug in code that determines whether a room is SK from roomname
 
-01-15-2017
+2017-01-15
 * Eliminated option `returnPosition` and added `returnData`
 * Fixed bug where preferHighway would not produce the intended results
 * Fixed bug where ignoreCreep behavior was reversed and creeps could not get unstuck 
