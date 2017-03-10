@@ -61,6 +61,9 @@ property | type | description
 # Changelog
 
 2017-03-06
+* Fixed a bug where public ramparts were not set as valid positions for pathing in the costmatrix (thanks ricane!)
+
+2017-03-06
 * Fixed a bug where pathfinder gets needlessly called when using `options.range` (thanks helam!)
 
 2017-01-17
