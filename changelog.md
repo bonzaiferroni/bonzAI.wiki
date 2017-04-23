@@ -24,3 +24,4 @@ The following are proposed changes currently being tested (testing branch).
 ### 2017-04-23 
 
 * `empire` is now imported from Empire.ts to avoid a circular reference with imports. `bundle: false` option should now work when compiling code (untested).
+* Added Scheduler.ts as a way to schedule tasks (alternative to `Game.time % 1000` type of checks)
