@@ -20,3 +20,10 @@ At the moment, automatic configuration is very basic, it sets up a RaidMission w
 
 ### `manual` configuration
 `manual` mode can be activated by the follow console command `opName.memory.manual = true`. In this mode, you'll get different console alerts guiding you through the process.
+
+Walkthrough
+
+1. Check ahead of time to make sure you have all the catalyzed boosts: 1k XUH2O, 1k XLHO2, 1k XZHO2, 1k XGHO2
+2. Place a flag `raid_myRaid` in the room you want to spawn the creeps 
+3. Place a flag `myRaid_attack_0` in the room you want to attack (should be within observer range and have a valid path that doesn't take you through other hostile rooms)
+4. Watch console for issues
