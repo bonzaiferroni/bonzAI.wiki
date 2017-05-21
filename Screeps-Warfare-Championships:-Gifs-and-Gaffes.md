@@ -46,19 +46,19 @@ Eventually my fleeing improved and I was able to do stuff like this. The green o
 
 Cowardly But Effective
 
-![](http://imgur.com/download/rBE3Lt0)
-
 Another unit that helped me take this room was The Longbow. During the breach phase of the attack, these ranged attackers stand on the edge of the room and alternate back and forth. They turned out to be incredibly effective even for very well healed melee+healer squads. Unit after unit melted up against them with virtually none lost in the process. 
 
-![](http://imgur.com/download/dA66DRl)
+![](http://imgur.com/download/rBE3Lt0)
 
 Here is what is happening on the other side. Due to all the healing power available and a full tick of safety, it would theoretically take a 1-hit-knockout to make a dent. 
 
-![](http://imgur.com/download/Ea2rYRt)
+![](http://imgur.com/download/dA66DRl)
 
 I wrote some code to nuke taiga's room with everything in range, and I didn't realize how many rooms were in range so there ended up being something like 11 nukes. Instead of trying to outrepair the wall, taiga just moved the wall! I like to think he laughed maniacally as 8+ nukes hit empty ground.
 
-Eventually I got the tag on this room due to a technicality but lets just say it was not my most celebrated victory.
+![](http://imgur.com/download/Ea2rYRt)
+
+Eventually I got the tag on this room due to a technicality but lets just say it was not my cleanest victory!
 
 # Evening The Odds
 
@@ -66,15 +66,15 @@ Making any kind of progress in a raid is very hard work when a room is properly 
 
 Fortunately there are sometimes tricks you can use to get an advantage. It is important to watch the defending creeps and come up with theories about the code that forms their behavior. 
 
-![](http://imgur.com/download/VwKdSM0)
-
 I wrote some code that allowed me to designate targets manually with a flag. If the creep has ranged attack parts they will use `range: 3` in Traveler/PathFinder options. This lets them correctly approach structures that are on the other side of the wall. (I'll be fixing the AutoLayout in bonzAI to make sure nothing can be reached as well!)
 
-![](http://imgur.com/download/6Rujygp)
+![](http://imgur.com/download/VwKdSM0)
 
-There are two things worth noting here. Sometimes you can "distract" creeps away from your main breach target, depending on how the defending creeps choose their targets. This isn't so much a problem with target choosing as a bigger issue with the creep-under-the-rampart style of defense. For a long time I've considered that the gold-standard of creep defense but it is fairly difficult to rule out distraction. 
+There are two things worth noting in the gif below. Sometimes you can "distract" creeps away from your main breach target, depending on how the defending creeps choose their targets. This isn't so much a problem with target choosing as a bigger issue with the creep-under-the-rampart style of defense. For a long time I've considered that the gold-standard of creep defense but it is fairly difficult to rule out distraction. 
 
 One solution is to spawn a creep to handle each group of attackers. However, if you are spawning more than one defender, might as well make it a melee+healer squad and then you won't have to worry about staying under a rampart. I'll be updating bonzAI to work with this style of defense in certain situations.
+
+![](http://imgur.com/download/6Rujygp)
 
 Another thing that you can sometimes exploit are attacks on worker creeps or repair units. This potentially makes the spawn busier and interferes with repairing.
 
