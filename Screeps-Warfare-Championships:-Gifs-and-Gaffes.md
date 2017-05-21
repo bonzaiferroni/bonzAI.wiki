@@ -74,9 +74,9 @@ I wrote some code that allowed me to designate targets manually with a flag. If 
 
 There are two things worth noting in the gif below. Sometimes you can "distract" creeps away from your main breach target, depending on how the defending creeps choose their targets. This isn't so much a problem with target choosing as a bigger issue with the creep-under-the-rampart style of defense. For a long time I've considered that the gold-standard of creep defense but it is fairly difficult to rule out distraction. 
 
-One solution is to spawn a creep to handle each group of attackers. However, if you are spawning more than one defender, might as well make it a melee+healer squad and then you won't have to worry about staying under a rampart. I'll be updating bonzAI to work with this style of defense in certain situations.
-
 ![](http://imgur.com/download/6Rujygp)
+
+One solution is to spawn a creep to handle each group of attackers. However, if you are spawning more than one defender, might as well make it a melee+healer squad and then you won't have to worry about staying under a rampart. I'll be updating bonzAI to work with this style of defense in certain situations.
 
 Another thing that you can sometimes exploit are attacks on worker creeps or repair units. This potentially makes the spawn busier and interferes with repairing.
 
