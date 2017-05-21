@@ -40,11 +40,11 @@ I could sometimes take out the single melee but the squads were a much bigger pr
 
 ![](http://imgur.com/download/su3NQgt)
 
-Eventually my fleeing improved and I was able to do stuff like this. The green overlay shows the cost matrix that the creeps are using for both fleeing and pathing to the target. It was interesting that giving higher costs to the positions that surrounded my creeps forced them to be a little spread out and ended up making it a little more effective. This concept could be used to support flanking behavior if you are trying to chase a ranged attacker.
+Eventually my fleeing improved and I was able to do stuff like this. The green overlay shows the cost matrix that the creeps are using for both fleeing and pathing to the target. It was interesting that giving higher costs to the positions that surrounded my creeps forced them to be a little spread out and ended up making it a little more effective. This concept could be used to support flanking behavior if you are trying to chase a ranged attacker. (a little slower because it was taken live)
 
 ![](http://imgur.com/download/dhxHfFo) 
 
-(a little slower because it was taken live)
+Fleeing as a squad had some interesting challenges. Do you flee in relation to the healer or the attacker or both? How do you guarantee they will stay together? In the end I decided to handle it like any other squad movement, have the healer lead and the attacker move on to the position that the healer was just standing.
 
 # Cowardly But Effective
 
