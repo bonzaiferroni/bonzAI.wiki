@@ -9,8 +9,8 @@ You can only code your defense/offense to handle the scenarios that you are able
 My first tag was from Seancl fairly early on in the games. He chose an excellent spot in one of my rooms to attack. Unfortunately I didn't get a gif. 
 
 ![](http://imgur.com/download/TFLsVM6)
-
 Here is the beginning of my downfall from taiga's attack. My defense code detected two clusters and spawned one for each cluster. This wasn't enough, since the majority of taiga's creeps could use ranged attack to do a decent amount of damage anyway.
+
 
 ![](http://imgur.com/download/VQgeu2I)
 
