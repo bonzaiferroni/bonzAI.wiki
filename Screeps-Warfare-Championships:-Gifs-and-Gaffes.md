@@ -1,6 +1,6 @@
 Recently a group of screeps players have been engaging in wargames. It was fun and I learned a great deal; bonzAI's defense/offense has improved substantially. I had 2 rooms tagged and was able to tag 4. Just about everyone got a tag and got tagged themselves. Tons of creative strategies and lessons learned all around.
 
-Atavus, who was the organizer of these wargames, is going to do a write-up that will give more detail on the wargames and the community that participates in them. Hope you will join in on the next round!
+Atavus, who was the organizer, is going to do a write-up that will give more detail on the wargames and the community that participates in them. Hope you will join in on the next round!
 
 You can only code your defense/offense to handle the situations that you are able to imagine, and other people have a way of not sticking to your rules. I hope these are useful for other players as they plan their defense and offense. All the code/commits can currently be found in the `testing` branch of bonzAI, which is open [source](https://github.com/bonzaiferroni/bonzAI/) and available to review, should it strike your fancy.
 
