@@ -1,4 +1,4 @@
-Recently a group of screeps players have been engaging in wargames. It was fun and I learned a great deal and improved bonzAI substantially. I had 2 rooms tagged and tagged 4. Just about everyone got a tag and got tagged themselves. Tons of creative strategies and lessons learned all around.
+Recently a group of screeps players have been engaging in wargames. It was fun and I learned a great deal; bonzAI's defense/offense has improved substantially. I had 2 rooms tagged and tagged 4. Just about everyone got a tag and got tagged themselves. Tons of creative strategies and lessons learned all around.
 
 Atavus, who was the organizer of these wargames, is going to do a write-up that will give more detail on the wargames and the community that participates in them. Hope you will join in on the next round!
 
