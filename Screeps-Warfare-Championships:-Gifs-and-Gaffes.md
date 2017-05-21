@@ -58,8 +58,6 @@ Here is what is happening on the other side. Due to all the healing power availa
 
 I wrote some code to nuke taiga's room with everything in range, and I didn't realize how many rooms were in range so there ended up being something like 11 nukes. Instead of trying to outrepair the wall, taiga just moved the wall! I like to think he laughed maniacally as 8+ nukes hit empty ground.
 
-![](http://imgur.com/download/rBARg8P)
-
 Eventually I got the tag on this room due to a technicality but lets just say it was not my cleanest victory!
 
 # Evening The Odds
