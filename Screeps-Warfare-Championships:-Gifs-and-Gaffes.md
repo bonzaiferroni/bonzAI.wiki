@@ -8,4 +8,4 @@ You can only code your defense/offense to handle the scenarios that you are able
 
 My first tag was from Seancl fairly early on in the games. He chose an excellent spot in one of my rooms to attack. Unfortunately I didn't get a gif. 
 
-![](http://imgur.com/TFLsVM6)
+![](http://imgur.com/download/TFLsVM6)
