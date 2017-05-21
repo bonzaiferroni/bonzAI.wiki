@@ -83,3 +83,5 @@ Another thing that you can sometimes exploit are attacks on worker creeps or rep
 ![](http://imgur.com/download/UaXIiWO)
 
 Special shout-out to Team Capybara, we fought the good fight! And congratulations to Team 1 for taking the victory. Final score was 7:8. Looking forward to the next round.
+
+https://screeps.com/a/#!/history/E19S42?t=19294740
