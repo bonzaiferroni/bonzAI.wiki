@@ -82,7 +82,7 @@ Another thing that you can sometimes exploit are attacks on worker creeps or rep
 
 ![](http://imgur.com/download/UaXIiWO)
 
-Special shout-out to Team Capybara, we fought the good fight! And congratulations to Team 1 for taking the victory. Final score was 7:8. Looking forward to the next round.
+Special shout-out to Team Capybara, we fought the good fight! And congratulations to Team 1 for taking the victory. Final score was 6:8. Looking forward to the next round.
 
 There were many more great stories from this event. I'll close with this gif showing Seancl tagging a room. He had triggered Safe Mode by breaching the wall but wasn't satisfied to throw in the towel just yet. 
 
