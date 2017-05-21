@@ -44,7 +44,9 @@ Eventually my fleeing improved and I was able to do stuff like this. The green o
 
 ![](http://imgur.com/download/dhxHfFo) 
 
-Cowardly But Effective
+(a little slower because it was taken live)
+
+# Cowardly But Effective
 
 Another unit that helped me take this room was The Longbow. During the breach phase of the attack, these ranged attackers stand on the edge of the room and alternate back and forth. They turned out to be incredibly effective even for very well healed melee+healer squads. Unit after unit melted up against them with virtually none lost in the process. 
 
