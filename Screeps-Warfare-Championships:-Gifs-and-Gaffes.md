@@ -36,7 +36,7 @@ About 800 ticks before they landed I got inspired to write EvacOperation to have
 
 It turns out taiga had some pretty challenging creep defense as well which included both single melee creeps and a healer+melee squad. 
 
-I could sometimes take out the single melee but the squads were a much bigger problem. Many of my creeps gave their parts in service of helping me improve my flee code. These were fully boosted 30-part melee creeps so combined with tower damage that could be up to 4500+ damage per tick, well past what could be easily healed. Their chase-code was pretty good so letting one get in range for even a single tick was almost certainly a death sentence.
+I could sometimes take out the single melee but the squads were a much bigger problem. Many of my creeps gave their parts in service of helping me improve my flee code. These were fully boosted creeps with 30 melee parts so combined with tower damage that could be up to 4500+ damage per tick, well past what could be easily healed. Their chase-code was pretty good so letting one get in range for even a single tick was almost certainly a death sentence.
 
 ![](http://imgur.com/download/su3NQgt)
 
