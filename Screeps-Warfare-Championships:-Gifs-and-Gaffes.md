@@ -28,9 +28,9 @@ There were 8 nukes inbound on that room and I had an interesting time writing co
 
 Ultimately I got the math right and every structure it tried to save was saved (in hindsight the power spawn should have been in that list). It only put ramparts on the structures that were deemed mission critical, and the two extra labs were considered an unnecessary luxury.
 
-About 800 ticks before they landed I got inspired to write EvacOperation to have creeps flee a room with an imminent nuke. Despite the fact that it was rushed it sort of worked! My solution was to pick a position in the middle of the room and have them try to flee up to a certain range that would require them to leave the room. A couple decided to return before the barrage ended due to a bug in this code (as always!).
-
 ![](http://imgur.com/download/diQ1tDQ)
+
+About 800 ticks before they landed I got inspired to write EvacOperation to have creeps flee a room with an imminent nuke. Despite the fact that it was rushed it sort of worked! My solution was to pick a position in the middle of the room and have them try to flee up to a certain range that would require them to leave the room. A couple decided to return before the barrage ended due to a bug in this code (as always!).
 
 # Run For Your Life
 
