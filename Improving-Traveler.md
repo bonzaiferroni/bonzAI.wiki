@@ -9,7 +9,7 @@ The basic algorithm that traveler uses hasn't changed much, so I wasn't expectin
 I will follow the same battery of tests that I used in my examination of [travelTo vs. moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency);
 
 ## Short distances: Path length ~20
-![Short distances](http://i.imgur.com/AYzph4T.gif)
+![Short distances](http://i.imgur.com/xP9m0jx.gif)
 
 This gif shows the new visualization that happens when a traveler finds a new path. This is really helpful for debugging and adds pretty much no overhead.
 
