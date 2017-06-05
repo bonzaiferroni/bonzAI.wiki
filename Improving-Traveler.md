@@ -38,3 +38,8 @@ One thing that concerned me at first, you don't see the initial pathfinding bump
 
 Pretty similar performance. Again, the last bump shouldn't be counted against oldTraveler, he was just the last one to arrive and had to do a stuck-repath. These creeps-included pathfinding calls tend to cost a lot because building the matrix is more intense in rooms with a decent number of creeps, and the cost of using the matrix is also higher. Overall, both performed well and both versions do a decent job of avoiding getting stuck as long as the roads are free of idle creeps.
 
+## Very long distances: ~1200
+
+
+
+![Very long performance](http://i.imgur.com/QnXbvlM.png)
