@@ -2,7 +2,22 @@ It has been about 6 months since I released my first version of Traveler, and in
 
 # Features
 
-### Visuals!
+## Visuals
+
+### Show your path
+
+![show your path](http://i.imgur.com/q24Lb7x.gif)
+On ticks where a new path is discovered, you can now see where your creep is headed. If the path was complete it will show up as orange, if incomplete it will show up as red.
+
+### Fatigue
+
+![fatigue](http://i.imgur.com/xcLjXI9.gif)
+If you creep can't move due to fatigue, it will now be surrounded by a blue halo. Think of this as a puddle of creep sweat.
+
+### Stuck
+
+![stuck](http://i.imgur.com/CY7mpsJ.gif)
+If your creep discovered it didn't move last tick, it will start showing a purple halo of confusion and doubt. This gets brighter as your stuck value increases until the creep finally decides to repath.
 
 
 ### Moving target
@@ -71,7 +86,7 @@ I discovered something unexpected in my testing, there were order effects that i
 
 newTraveler seemed to be consistently worse than oldTraveler. I spent a long time trying to figure out why this was the case, because I had made a few "optimizations" that should have given it slightly less overhead.
 
-But when I switched the order, I saw newTraveler now beat oldTraveler by quite a bit. After randomizing the order that the tests were performed, I saw this.
+When I switched the order, I saw newTraveler now beat oldTraveler by quite a bit. After randomizing the order that the tests were performed, I saw this.
 
 ![order effects 2](http://i.imgur.com/IuAXdNS.png)
 
