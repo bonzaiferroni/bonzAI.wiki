@@ -4,6 +4,8 @@ It has been about 6 months since I released my first version of Traveler, and in
 
 ## Visuals
 
+I've added a few visuals to make traveler more interesting and useful. These visuals do not add any overhead to the cpu. Instead of having an option to show visuals or not, I've made it very clear in the code which statements are producing them, and you can comment them out if it is undesirable.
+
 ### Show your path
 
 ![show your path](http://i.imgur.com/q24Lb7x.gif)
