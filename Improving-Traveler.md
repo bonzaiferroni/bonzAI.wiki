@@ -2,6 +2,21 @@ It has been about 6 months since I released my first version of Traveler, and in
 
 # Features
 
+### Visuals!
+
+
+### Moving target
+This is a new option that allows you to avoid making a new pathfinding call when your destination is only 1 position away from what it was previously. The new direction is just added to the path. This should be used with caution or with a higher range value as it could end up giving you a winding path, depending on how your destination is moving.
+
+### Offroad
+In this mode, swamps are given a cost of 1. So all passable tiles will have a cost of 1 regardless if they are a road, plain, or swamp. This is useful for creeps that carry energy on their trips to pickup the energy. If they aren't carrying anything, they won't incur fatigue even when moving over swamps. This lets you keep your roads clear for traffic that can benefit from the road.
+
+### `options.stuckValue` and smarter unstuck-behavior
+This replaces `options.ignoreStuck` and represents the `stuckCount` at which your creep considers itself stuck. As before, `stuckCount` is incremented on ticks where your creep is trying to move but isn't going anywhere (and reset to 0 on ticks where it has successfully moved along the path). However, creeps don't repath automatically after reaching the `stuckValue`. Rather, there is a 50% chance they will repath after this happens. In my experience this results in better unstuck-behavior. There is a chance one creep will move first and that breaks up the congestion, and also stops them from all trying to move along the same detour at once. The default value is `2`.
+
+### `options.repath`
+This lets you set a probability that your creeps will repath even with the same destination. It can be helpful in situations where your creeps need to reevaluate their path more often (perhaps a raiding situation where the costmatrix is changing). Setting it to 1 will make them repath every tick, .5 will give them a 50% chance of repathing, and .1 a 10% chance.
+
 # Performance
 
 The basic algorithm that traveler uses hasn't changed much, but I spent some time investigating small ways that I could improve performance. Much thanks to all the people in #help who put up with my questions/tests. It is best to use the averages in the following graphs as just a rule of thumb, I discovered that there were order effects and there were also small things that might skew the results (like whether one creep gets "stuck" at the end because the other stopped in front of it).
@@ -60,6 +75,6 @@ But when I switched the order, I saw newTraveler now beat oldTraveler by quite a
 
 ![order effects 2](http://i.imgur.com/IuAXdNS.png)
 
-Much better! Overall, I found that on ticks where no pathfinding is needed, newTraveler was about .015 cpu faster, just over 5%. That may not seem like much, but with ~500 creeps moving each tick that comes to ~7.5 cpu!
+Much better! Overall, I found that on ticks where no pathfinding is needed, newTraveler was about .01 cpu faster, just over 5%. That may not seem like much, but with ~500 creeps moving each tick that comes to ~5 cpu!
 
 Pathfinding performance seemed to favor newTraveler as well, but more systematic testing should be done to verify that.
