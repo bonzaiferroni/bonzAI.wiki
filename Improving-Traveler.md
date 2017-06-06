@@ -4,7 +4,7 @@ It has been about 6 months since I released my first version of Traveler, and in
 
 # Performance
 
-The basic algorithm that traveler uses hasn't changed much, so I wasn't expecting huge differences in performance (TL;DR: I didn't find any). In order to support a more efficient memory footprint I wanted to rule out that the only-as-needed memory serialization did not add too much overhead.
+The basic algorithm that traveler uses hasn't changed much, but I spent some time investigating small ways that I could improve performance. Much thanks to all the people in #help who put up with my questions/tests. It is best to use the averages in the following graphs as just a rule of thumb, I discovered that there were order effects and there were also small things that might skew the results (like whether one creep gets "stuck" at the end because the other stopped in front of it).
 
 I will follow the same battery of tests that I used in my examination of [travelTo vs. moveTo](https://github.com/bonzaiferroni/bonzAI/wiki/Improving-on-moveTo's-efficiency);
 
@@ -40,6 +40,26 @@ Pretty similar performance. Again, the last bump shouldn't be counted against ol
 
 ## Very long distances: ~1200
 
+![very long map](http://i.imgur.com/curp41t.png)
 
+To make sure the long distance pathing still worked as expected, I had them both go on another epic journey.
 
 ![Very long performance](http://i.imgur.com/QnXbvlM.png)
+
+Both creeps were able to make the journey in one piece! There appears to be a much higher initial spike for newTraveler, but then it paths less often as well.
+
+## A performance close-up
+
+I discovered something unexpected in my testing, there were order effects that influenced performance. In all the previous tests, I called newTraveler's function first, and then oldTraveler's. Here is what you see when you zoom in:
+
+![order effects 1](http://i.imgur.com/bnmAF3j.png)
+
+newTraveler seemed to be consistently worse than oldTraveler. I spent a long time trying to figure out why this was the case, because I had made a few "optimizations" that should have given it slightly less overhead.
+
+But when I switched the order, I saw newTraveler now beat oldTraveler by quite a bit. After randomizing the order that the tests were performed, I saw this.
+
+![order effects 2](http://i.imgur.com/IuAXdNS.png)
+
+Much better! Overall, I found that on ticks where no pathfinding is needed, newTraveler was about .015 cpu faster, just over 5%. That may not seem like much, but with ~500 creeps moving each tick that comes to ~7.5 cpu!
+
+Pathfinding performance seemed to favor newTraveler as well, but more systematic testing should be done to verify that.
