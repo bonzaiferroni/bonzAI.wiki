@@ -1,4 +1,4 @@
-_This code is still being tested. If you are using it, let me know if you run into any problems._
+_Traveler now has [its very own repository](https://github.com/bonzaiferroni/Traveler/) This page will be kept as it is in case anyone wants to use this version._
 
 Traveler is a general-purpose tool for moving your creeps around. Feel free to fork and use in other projects.
 
