@@ -1,3 +1,5 @@
+_Since I wrote this, bonzAI has seen a couple changes that make this a tad outdated. Almost everything works as it did before, but I now use an Agent class as a wrapper for creeps and there are a few other minor changes._
+
 This framework was designed to make it easy to implement new creep behavior. Most of the time, it is as simple as writing a new mission and adding it to an operation. Here is a quick overview of how to think of "missions" and "operations".
 
 * **Missions** are where the majority of your game logic will go: creep behavior, tower behavior, terminal behavior, etc.. These define the processes that you want your creeps to carry out.
