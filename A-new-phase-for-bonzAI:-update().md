@@ -1,4 +1,4 @@
-One thing that bonzAI has always done rather inefficiently is finding/creating its Operations. Every tick it has to scan through your flags and create new objects. These get used for one tick only. The cost for this process will increase as the number of flags increase, as well as the number of operation types increase.
+One thing that bonzAI has always done rather inefficiently is finding/creating its Operations. Every tick it has to scan through your flags and create new objects. These get used for one tick only. The cost for this process will increase as the number of flags and operation types increase.
 
 There is another drawback to this method. Since your operations/missions only live for one tick, the only way to give them a "history" is to save data to memory.
 
