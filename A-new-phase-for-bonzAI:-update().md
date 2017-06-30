@@ -70,3 +70,27 @@ interface MiningMemory extends MissionMemory {
     spawnDistance: number;
 }
 ```
+
+Within MiningMission I now have these two fields:
+```Typescript
+export class MiningMission extends Mission {
+    public state: MiningState;
+    public memory: MiningMemory;
+    // ...
+}
+
+Converting a mission is fairly simple if you do something like this, and remove the fields in the class itself for the object in question. For example, if I remove `miningMission.container` and add it to MiningState, my IDE will now complain about each `miningMission.container` reference. I just have to iterate through these (F2 on webstorm) and change the reference to `miningMission.state.container`. This is a pretty brainless task, I recommend doing it with a light beer-buzz and some metallica playing.
+
+## So what are the payoffs?
+
+First, the CPU drop was pretty dramatic, at least by my standards. I immediately saw a 10% - 15% drop. Most of this was in the `init()` phase, which went from about 50-60 cpu per tick to 30-40. This is just because it doesn't have to create thousands of missions/operations each tick anymore. 
+
+Second, the fact that your objects can now live longer than one tick opens the door for a lot of creativity. For example, in my BaseRepairMission I have a function that figures out which towers should participate in the repair based on the coordinates of the object being repaired. Since this return value is not going to change very often, I can memoize the function fairly painlessly. I put this in my `init()` function:
+```Typescript
+this.towerSearch = _.memoize(this.towerSearch);
+```
+And works exactly as you'd expect! On each global refresh I see this function has a cpu cost of around .2, and on all other ticks I see it has a cpu cost of around .002. Pretty neat!
+
+## What are the drawbacks?
+
+The major issue, bonzAI just got more complicated. An extra phase, and a pretty decent chance for unintuitive behavior in each mission due to how the nodes support objects. It is up to you to decide if that is worth it. When I'm done testing this code, I plan to immortalize the current code in the master branch as version 2. This new code will become version 3.
