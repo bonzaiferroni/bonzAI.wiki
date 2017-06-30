@@ -52,7 +52,7 @@ For the most part, I started out with the process I described above. I renamed t
 
 There may be some functions that you want to move to the `init` function, so that they only run once per the life of the object. Stuff like `igorPosition`, `upgraderPositions` are great to put here. I would advise a bit of caution though, this is not a good place to put CPU-heavy functions with the rationale that it is good to only run them once. Most of the time, this will run during global refresh phases which already have to do a lot of heavy lifting by parsing your code. Adding a lot of extra overhead to these ticks will cause spikes and possibly timeouts.
 
-The vast majority of the updates to each mission were just assigning the short-lived objects to `mission.state`. I started defining an interface for `mission.memory` and `mission.state` in the abstract class. This is nice because `any` doesn't give you any type help, and it is easy to run into bugs. The downside is it adds a bit over extra work for setting up each mission. I now declare something like this in each mission header:
+The vast majority of the updates to each mission were just assigning the short-lived objects to `mission.state`. I started defining an interface for `mission.memory` and `mission.state` in the abstract class. This is nice because `any` doesn't give you any type help, and it is easy to run into bugs. The downside is it adds a bit of extra work for setting up each mission. I now declare something like this in each mission header:
 
 ```Typescript
 interface MiningState extends MissionState {
