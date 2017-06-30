@@ -91,6 +91,8 @@ this.towerSearch = _.memoize(this.towerSearch);
 ```
 And works exactly as you'd expect! On each global refresh I see this function has a cpu cost of around .2, and on all other ticks I see it has a cpu cost of around .002. Pretty neat!
 
+You now also have an easy way to cache much larger objects, like costmatrices. It was prohibitive to cache these on the mission/operation level before just due to the memory footprint. Now, go ahead and save them to a field in your operation/mission, no problemo!
+
 ## What are the drawbacks?
 
 The major issue, bonzAI just got more complicated. An extra phase, and a pretty decent chance for unintuitive behavior in each mission due to how the nodes support objects. It is up to you to decide if that is worth it. When I'm done testing this code, I plan to immortalize the current code in the master branch as version 2. This new code will become version 3.
