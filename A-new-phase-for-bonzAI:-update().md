@@ -32,6 +32,8 @@ So operation `foo` on node 1 will get created on tick 0 and be live for ticks 0,
 
 So if you work this way, it is important to have an accurate understanding of the "lifetime" of each of your objects. Any data that you cache on an object needs to be something that is fixed or very unlikely to change. For example, you'll get into some funny behavior if the four versions of your `foo` operation disagree on where a creep should travel.
 
+You still have `operation.memory` and `mission.memory` which work the way they always have, and are still useful for providing a reliable "history" for any operation/mission.
+
 ## Dealing with short-lived objects
 
 All gameobjects, Creep, Room, etc. really are only intended to be used on the tick that they are created. You can cache a creep on tick 5, and that reference will remain valid, but it will always refer to the creep that existed on tick 5. A new creep object with the same soul was created on all subsequent ticks and those are the objects that you ought to be using. 
