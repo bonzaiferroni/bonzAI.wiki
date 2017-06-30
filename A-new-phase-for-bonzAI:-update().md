@@ -78,7 +78,7 @@ export class MiningMission extends Mission {
     public memory: MiningMemory;
     // ...
 }
-
+```
 Converting a mission is fairly simple if you do something like this, and remove the fields in the class itself for the object in question. For example, if I remove `miningMission.container` and add it to MiningState, my IDE will now complain about each `miningMission.container` reference. I just have to iterate through these (F2 on webstorm) and change the reference to `miningMission.state.container`. This is a pretty brainless task, I recommend doing it with a light beer-buzz and some metallica playing.
 
 ## So what are the payoffs?
