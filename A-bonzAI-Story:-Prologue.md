@@ -65,7 +65,7 @@ Of course, novice walls don't last forever! Soon after they dropped, I had my fi
 
 ![first alliance](http://i.imgur.com/GQFFnea.png)
 
-Eventually we decided team up, with the understanding that we could still battle it out over that room. A year later, I have yet to take it from him, [taiga is still the proud owner of E27S15](https://screeps.com/a/#!/room/E27S15). Although it hasn't been for lack of trying, that was the room that I tried to tag during the [Screeps Warfare Championships](https://github.com/bonzaiferroni/bonzAI/wiki/Screeps-Warfare-Championships:-Gifs-and-Gaffes):
+Eventually we decided to team up, with the understanding that we could still battle it out over that room. A year later, I have yet to take it from him, [taiga is still the proud owner of E27S15](https://screeps.com/a/#!/room/E27S15). Although it hasn't been for lack of trying, that was the room that I tried to tag during the [Screeps Warfare Championships](https://github.com/bonzaiferroni/bonzAI/wiki/Screeps-Warfare-Championships:-Gifs-and-Gaffes):
 
 ![taiga attack](http://i.imgur.com/hLU0R8c.gif)
 
