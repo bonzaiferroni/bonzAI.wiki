@@ -19,7 +19,7 @@ Of course, in order to let your 5-WORK harvester stand at the source the whole t
 
 ![harvester roles](http://i.imgur.com/ewMDV6e.gif)
 
-It's a good thing I had all those roads, right?
+It's a good thing I had all those roads, right? I also seem to have the belief that hovering my mouse over the creep allows it to perform more efficiently.
 
 ## My First Neighbors
 
@@ -31,7 +31,7 @@ I was super jealous about my neighbor to the southwest, [Marcel2508](https://scr
 
 ![Marcel2508](http://i.imgur.com/5qcdeB0.gif)
 
-Of course, neither of us had any idea how much room would be required for structures as RCL increases. He eventually ran out of room and had a pretty hard time compensating. We were friendly rivals up until he decided to stop playing. We would share ideas and talk about strategies. After he stopped playing I totally used all the energy in the storage that he left behind. Mwahahaha!
+Of course, neither of us had any idea how much room would be required for structures as RCL increases. He eventually ran out of room and had a pretty hard time compensating. We were friendly rivals up until he decided to stop playing. We would share ideas and talk about strategies. After he stopped playing I totally used all the energy in the storage that he left behind (*evil laughter*).
 
 I decided my neighbor to the north was going to help me test the first iteration of my raiding code.
 
@@ -43,4 +43,6 @@ Brace yourself for the brilliance that went into my first attempt at raiding:
 
 Here's what I recall from how it worked:
 
-* The healing role was initially called "Paladin" but I eventually renamed it to the infinitely more eloquent "HealStump". Because I only had enough spawn energy to build a creep with maybe 4-5 HEAL parts, I knew I would need several of these in order to survive the tower. They were supposed to stand together near the location that I manually set for them, heal each other, and heal nearby attacker creeps. 
+The healing role was initially called `Paladin` but I eventually renamed it to the infinitely more eloquent `HealStump`. Because I only had enough spawn energy to build a creep with maybe 4-5 HEAL parts, I knew I would need several of these in order to survive the tower. They were supposed to stand together near the location that I manually set for them, heal each other, and heal nearby attacker creeps. 
+
+If you do the math, the only reason I survived is because his tower wasn't targeting me for some reason. I also had no idea that he wasn't an active player, I sent him plenty of unanswered apologies.
