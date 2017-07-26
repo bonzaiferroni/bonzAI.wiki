@@ -5,7 +5,7 @@ This is the history of the bonzAI codebase. I enjoy reading narratives like this
 # Prologue: Before bonzAI
 
 ## My First Room
-I'm a terrible showoff. I pester my friends with gifs from whatever project I'm working on. So I have gifs starting from day 1 playing Screeps. Here is my first room:
+I'm a terrible showoff. I constantly pester my friends with gifs from whatever project I'm working on. As a result, I have gifs starting from day 1 playing Screeps. Here is my first room:
 
 ![first room](http://i.imgur.com/16Be918.gif)
 
