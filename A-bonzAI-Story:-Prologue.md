@@ -59,6 +59,14 @@ Eventually I realized that some SKs would require 4-5 creeps and that seemed ine
 
 ![Second SK](http://i.imgur.com/b2jEY9t.gif)
 
+## Adopting TypeScript
+
+I should describe the evolution of my codebase that was happening over this time. Like everyone else, I started out with the boilerplate javascript from the tutorial. By the time I decided to tackle multi-room functionality, this code was starting to feel a little restrictive. 
+
+Before Screeps, I hadn't written a line of javascript. I was (and still am) relatively new at programming. I started learning Java the year before and also had a few months of C# under my belt. Both of those languages have a strong Object-Oriented foundation, and OOP was really the only coding style that I was familiar with. The prototype-based polymorphism in javascript was very confusing at first. I was also used to the safe, warm, fuzzy blanket that is static typing. For this reason, I adopted TypeScript fairly early on. I'm very glad I did, viewing the javascript that would be transpiled from my TypeScript code helped me to understand JS much better.
+
+I had a pretty basic plan that surprisingly hasn't changed a great deal over time (I'll give more details in the next chapter). I ran this plan by one of the veteran players, asking whether they thought it would work. Since I started about 3 weeks before the steam release, I was one of the only novice players at the time. I had all the veterans to myself! I pestered them with many questions. I was given enough encouragement with my plan that I thought it would be worth a try.
+
 ## My First Alliance
 
 Of course, novice walls don't last forever! Soon after they dropped, I had my first run-in with a veteran player. It was none other than the legendary [taiga](https://screeps.com/a/#!/profile/taiga). I believe he was ~GCL10 at the time. He managed to snag a room that I had my eye on, and I was deciding whether or not to cause a ruckus over it. Here is our first exchange:
