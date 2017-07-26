@@ -35,11 +35,9 @@ Of course, neither of us had any idea how much room would be required for struct
 
 After he stopped playing, I totally used all the energy in the storage that he left behind. (*evil laughter*)
 
-I decided my neighbor to the north was going to help me test the first iteration of my raiding code.
-
 ## My First Raid
 
-Brace yourself for the brilliance that went into my first attempt at raiding:
+I decided my neighbor to the north was going to help me test the first iteration of my raiding code. Brace yourself for the brilliance:
 
 ![first raid](http://i.imgur.com/U8Ptbf3.gif)
 
