@@ -19,7 +19,7 @@ Of course, in order to let your 5-WORK harvester stand at the source the whole t
 
 ![harvester roles](http://i.imgur.com/ewMDV6e.gif)
 
-It's a good thing I had all those roads, right? I also seem to have the belief that hovering my mouse over the creep allows it to perform more efficiently.
+It's a good thing I had all those roads, right? Judging by my cursor movements, I also seem to hold the belief that hovering my mouse over the creep allows it to perform more efficiently. Behold, the secret to my success!
 
 ## My First Neighbors
 
