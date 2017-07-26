@@ -31,7 +31,9 @@ I was super jealous about my neighbor to the southwest, [Marcel2508](https://scr
 
 ![Marcel2508](http://i.imgur.com/5qcdeB0.gif)
 
-Of course, neither of us had any idea how much room would be required for structures as RCL increases. He eventually ran out of room and had a pretty hard time compensating. We were friendly rivals up until he decided to stop playing. We would share ideas and talk about strategies. After he stopped playing I totally used all the energy in the storage that he left behind (*evil laughter*).
+Of course, neither of us had any idea how much room would be required for structures as RCL increases. He eventually ran out of room and had a pretty hard time compensating. We were friendly rivals up until he decided to stop playing. We would share ideas and talk about strategies. 
+
+After he stopped playing, I totally used all the energy in the storage that he left behind. (*evil laughter*)
 
 I decided my neighbor to the north was going to help me test the first iteration of my raiding code.
 
