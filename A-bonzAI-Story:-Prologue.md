@@ -71,6 +71,6 @@ Eventually we decided to team up, with the understanding that we could still bat
 
 Of course that didn't happen until a long time afterward, I'm getting ahead of myself. 
 
-## The next chapter
+## The Next Chapter
 
 This seems like a good place to end our prologue. Joining the `ThunderKittens` added a whole new layer to screeps. We shared many ideas and eventually came up with a spec for a codebase that we could share: `KClub`. This would eventually be forked to create `bonzAI`. But more about that in the next chapter!
