@@ -53,9 +53,24 @@ Source Keepers were a fun challenge right from the beginning. Back when I starte
 
 ![First SK 1](http://i.imgur.com/b7Yejvn.gif) ![First SK 2](http://i.imgur.com/wrKohxT.gif)
 
-I was unable to spawn 50-part creeps, so I had to make do with several smaller creeps. They would idle nearby and block the SK when it spawned, together delivering an unsportsmanlike beatdown. Since they trap the SK on its spawn, I gave them the role name `Trapper`, which I still use for my SK killers. 
+I was unable to spawn 50-part creeps, so I had to make do with several smaller creeps. They would idle nearby and block the SK when it spawned, together delivering an unsportsmanlike beatdown. Since they trap the SK on its spawn, I gave them the role name `Trapper`, which I still use for my SK killers. One of the best parts about SK harvesting is stealing their lunch money. The solution on the right allowed my scavenger to approach the spawn and retrieve the dropped energy.
 
 Eventually I realized that some SKs would require 4-5 creeps and that seemed inefficient, so I refactored to allow just a single creep:
 
 ![Second SK](http://i.imgur.com/b2jEY9t.gif)
 
+My First Alliance
+
+Of course, novice walls don't last forever! Soon after they dropped, I had my first run-in with a veteran player. It was none other than the legendary [taiga](https://screeps.com/a/#!/profile/taiga). I believe he was ~GCL10 at the time. He managed to snag a room that I had my eye on, and I was deciding whether or not to cause a ruckus over it. Here is our first exchange:
+
+![first alliance](http://i.imgur.com/GQFFnea.png)
+
+Eventually we decided team up, with the understanding that we could still battle it out over that room. A year later, I have yet to take it from him, [taiga is still the proud owner of E27S15](https://screeps.com/a/#!/room/E27S15). Although it hasn't been for lack of trying, that was the room that I tried to tag during the [Screeps Warfare Championships](https://github.com/bonzaiferroni/bonzAI/wiki/Screeps-Warfare-Championships:-Gifs-and-Gaffes):
+
+![taiga attack](http://i.imgur.com/hLU0R8c.gif)
+
+Of course that didn't happen until a long time afterward, I'm getting ahead of myself. 
+
+## The next chapter
+
+This seems like a good place to end our prologue. Joining the `ThunderKittens` added a whole new layer to screeps. We shared many ideas and eventually came up with a spec for a codebase that we could share: `KClub`. This would eventually be forked to create `bonzAI`. But more about that in the next chapter!
