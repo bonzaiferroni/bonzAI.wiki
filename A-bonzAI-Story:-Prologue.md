@@ -33,7 +33,7 @@ I was super jealous about my neighbor to the southwest, [Marcel2508](https://scr
 
 Of course, neither of us had any idea how much room would be required for structures as RCL increases. He eventually ran out of room and had a pretty hard time compensating. We were friendly rivals up until he decided to stop playing. We would share ideas and talk about strategies. 
 
-After he stopped playing, I totally used all the energy in the storage that he left behind. (*evil laughter*)
+After he stopped playing, I totally used all the energy in the storage that he left behind.
 
 ## My First Raid
 
@@ -46,3 +46,14 @@ Here's what I recall from how it worked:
 The healing role was initially called `Paladin` but I eventually renamed it to the infinitely more eloquent `HealStump`. Because I only had enough spawn energy to build a creep with maybe 4-5 HEAL parts, I knew I would need several of these in order to survive the tower. They were supposed to stand together near the location that I manually set for them, heal each other, and heal nearby attacker creeps. 
 
 If you do the math, the only reason I survived is because his tower wasn't targeting me for some reason. I also had no idea that he wasn't an active player, I sent him plenty of unanswered apologies.
+
+## My First Source Keeper Solution
+
+Source Keepers were a fun challenge right from the beginning. Back when I started playing, SK sources yielded more energy and the NPC invaders were also easier to deal with. My first SK solution had just as much elegance as my first raiding code:
+
+![First SK](http://i.imgur.com/b7Yejvn.gif)
+
+I was unable to spawn 50-part creeps, so I had to make do with several smaller creeps. They would idle nearby and block the SK when it spawned, delivering an unsportsmanlike beatdown. Eventually I realized that some SKs would require 4-5 creeps and that seemed inefficient, so I refactored to allow just a single creep:
+
+![Second SK](http://i.imgur.com/b2jEY9t.gif)
+
