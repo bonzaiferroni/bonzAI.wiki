@@ -7,3 +7,7 @@ This is the history of the bonzAI codebase. I enjoy reading narratives like this
 I'm a terrible showoff. I pester my friends with gifs from whatever project I'm working on. So I have gifs starting from day 1 playing Screeps. Here is my first room:
 
 ![first room](http://i.imgur.com/16Be918.gif)
+
+This is not a history view, it shows you how fast the ticks were at that time (early June 2016). Screeps has supplied me with a steady stream of challenges ever since the beginning. In my [Community.push()](http://screepsworld.com/2017/06/introducing-new-series-community-push/) survey it asks about "eureka moments". If I had taken that survey, I think I would have mentioned figuring out that I could completely harvest a source using a 5-WORK creep, provided that creep could always stand by the source. You can tell how excited I was by my cursor movements:
+
+![efficient harvest](http://i.imgur.com/9P3KCwi.gif)
