@@ -51,9 +51,11 @@ If you do the math, the only reason I survived is because his tower wasn't targe
 
 Source Keepers were a fun challenge right from the beginning. Back when I started playing, SK sources yielded more energy and the NPC invaders were also easier to deal with. My first SK solution had just as much elegance as my first raiding code:
 
-![First SK](http://i.imgur.com/b7Yejvn.gif)
+![First SK 1](http://i.imgur.com/b7Yejvn.gif) ![First SK 2](http://i.imgur.com/wrKohxT.gif)
 
-I was unable to spawn 50-part creeps, so I had to make do with several smaller creeps. They would idle nearby and block the SK when it spawned, delivering an unsportsmanlike beatdown. Eventually I realized that some SKs would require 4-5 creeps and that seemed inefficient, so I refactored to allow just a single creep:
+I was unable to spawn 50-part creeps, so I had to make do with several smaller creeps. They would idle nearby and block the SK when it spawned, together delivering an unsportsmanlike beatdown. Since they trap the SK on its spawn, I gave them the role name `Trapper`, which I still use for my SK killers. 
+
+Eventually I realized that some SKs would require 4-5 creeps and that seemed inefficient, so I refactored to allow just a single creep:
 
 ![Second SK](http://i.imgur.com/b2jEY9t.gif)
 
