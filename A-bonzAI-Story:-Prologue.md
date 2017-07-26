@@ -37,7 +37,7 @@ After he stopped playing, I totally used all the energy in the storage that he l
 
 ## My First Raid
 
-I decided my neighbor to the north was going to help me test the first iteration of my raiding code. Brace yourself for the brilliance:
+I decided my neighbor to the north was going to help me test the first iteration of my raiding code. Brace yourself for a dose of brilliance:
 
 ![first raid](http://i.imgur.com/U8Ptbf3.gif)
 
