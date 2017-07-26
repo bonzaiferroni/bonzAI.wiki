@@ -43,7 +43,7 @@ I decided my neighbor to the north was going to help me test the first iteration
 
 Here's what I recall from how it worked:
 
-The healing role was initially called `Paladin` but I eventually renamed it to the infinitely more eloquent `HealStump`. Because I only had enough spawn energy to build a creep with maybe 4-5 HEAL parts, I knew I would need several of these in order to survive the tower. They were supposed to stand together near the location that I manually set for them, heal each other, and heal nearby attacker creeps. 
+The healing role was initially called `Paladin` but I eventually renamed it to the infinitely more eloquent `HealStump`. Because I only had enough spawn energy to build a creep with maybe 4-5 HEAL parts, I knew I would need several of these in order to survive the tower. They were supposed to stand together near the location that I manually set for them, heal each other, and heal nearby attacker creeps. Look how well they manage to stay together while traveling!
 
 If you do the math, the only reason I survived is because his tower wasn't targeting me for some reason. I also had no idea that he wasn't an active player, I sent him plenty of unanswered apologies.
 
