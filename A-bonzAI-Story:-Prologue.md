@@ -59,7 +59,7 @@ Eventually I realized that some SKs would require 4-5 creeps and that seemed ine
 
 ![Second SK](http://i.imgur.com/b2jEY9t.gif)
 
-My First Alliance
+## My First Alliance
 
 Of course, novice walls don't last forever! Soon after they dropped, I had my first run-in with a veteran player. It was none other than the legendary [taiga](https://screeps.com/a/#!/profile/taiga). I believe he was ~GCL10 at the time. He managed to snag a room that I had my eye on, and I was deciding whether or not to cause a ruckus over it. Here is our first exchange:
 
