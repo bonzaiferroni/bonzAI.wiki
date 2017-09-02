@@ -44,6 +44,15 @@ Here is KasamiBot defending a remote harvest room from the bonzonian scourge:
 
 ![kasamidefense](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botArena-remoteWar.gif)
 
+## ZeSwarm
+By far the most unexpected an unorthodox participant is ZeSwarm, a bot authored by ags131.
+
+![ZeSwarm](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-zeSwarm.gif)
+
+The above gif doesn't come anywhere close to showing the devastating potential of ZeSwarm. Unfortunately I have witnessed it first-hand. ZeSwarm happened to spawn right next to me in one of our preliminary test-runs. Within just a matter of seconds the whole section of the map was a blazing fury of angry red dots. This completely shut down potential for remote harvesting. My AI just kept sending remote harvesters to their doom and did not make much progress. By the time safe mode had run out, it hadn't even finished building a tower. My room was sacked before it could even put up a fight.
+
+At the moment, ZeSwarm shines the brightest during the early stages of the round. It doesn't yet have the economy to leverage that early advantage, although I'm sure it will only get better.
+
 # Join Us
 The home of the Botarena community is the [#botarena](https://screeps.slack.com/messages/C6N0AHRNE/) channel on the official screeps slack. Whether your interest is spectating or participating or both, there should be an opportunity. They have yet to work out the details, but there is talk of having multiple tiers with different contestants in each. Players who are fairly new to automation or do not yet have everything automated will be able to join a tier that is easier-going.
 
