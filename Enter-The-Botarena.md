@@ -31,7 +31,7 @@ bonzAI still does not have automatic room-raiding, so the best it can hope for r
 
 ![roomPlanter](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-plantRoom.gif)
 
-Hopefully complete automation will not be far away and bonzAI will be a bot worth wagering on.
+Hopefully complete automation will not be far away and bonzAI will be a bot worth betting on.
 
 ## KasamiBot
 Kasami is a relatively new name among Screeps botters, but it is already clear that it can go toe-to-toe with the ones that have been around longer.
