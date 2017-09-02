@@ -8,7 +8,7 @@ The tournament is hosted on a private server that features extremely fast tick r
 
 The fast tick times makes the tournament quite a spectacle. It only takes about an hour for the first 20k ticks. In less than 24 hours, AIs can have several rooms, some of them at RCL8. Even after things are in full swing the tick rates are quite high, still about 2-3 ticks per second. This makes it possible for tournaments to play out in a matter of days.
 
-The tournament should be interesting for both players and spectators. Thanks to the technical expertise of the players supporting the event, there will be a way for everyone to [watch via a live stream](https://www.twitch.tv/ags131) on twitch. They plan to have an organized betting system where credits can be wagered on the bot you consider most likely to succeed. 
+The tournament should be interesting for both players and spectators. Thanks to the technical expertise of the players supporting the event, there will be a way for everyone to [watch via a live stream](https://www.twitch.tv/ags131) on twitch. They plan to have an organized betting system where credits can be wagered on the bot you consider most likely to win. 
 
 This will be an ongoing event. Matches can have unique rules and configurations. Which bot would win in a world made up completely of swamps? What if NPC invaders were more frequent or dropped 100x the energy? Starting off, they will keep things simple and standard, but as things progress they will vote on new challenges.
 
