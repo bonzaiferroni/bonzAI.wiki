@@ -16,7 +16,7 @@ This will be an ongoing event. Matches can have unique rules and configurations.
 To test the system, a few preliminary rounds have already been held. There were some familiar names and also some new ones. Let's meet a few of the contenders.
 
 ## TooAngel
-TooAngel is probably the most established name in Bottery, and for good reason. His bot was publicly available and fully automated long before anyone else.
+TooAngel is probably the most established name in bottery, and for good reason. His bot was publicly available and fully automated long before anyone else.
 
 ![TooAngel](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/TooAngel.png)
 
