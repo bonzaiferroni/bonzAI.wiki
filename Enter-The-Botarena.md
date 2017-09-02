@@ -1,6 +1,6 @@
 The Botarena ([#botarena](https://screeps.slack.com/messages/C6N0AHRNE/) on slack) is a fully automated tournament for Screeps AIs. The rules are simple: no player action besides spawning will be allowed, including code changes. AIs must rely solely on their programming to face off and prove their mettle. The last bot standing wins. 
 
-# Fast and Furious
+# Fast and Furious: 200ms ticks
 
 The tournament is hosted on a private server that features extremely fast tick rates. Starting out, the ticks tend to be about 5 per second. You can see hiryus' creeps scooting around the room:
 
