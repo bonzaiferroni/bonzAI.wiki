@@ -18,6 +18,26 @@ To test the system, a few preliminary rounds have already been held. There were 
 ## TooAngel
 TooAngel is probably the most established name in Bottery, and for good reason. His bot was publicly available and fully automated long before anyone else.
 
-Unfortunately I don't have a proper gif of a TooAngel's room.. However, from experience I can say that TooAngel is a very effective bot. In particular, the ability for TooAngel rooms to quickly and dependably grow back after being sacked is downright impressive. If you want to eradicate TooAngel, you have to be sure to take down every room.
+![TooAngel](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/TooAngel.png)
+
+Unfortunately I don't have a proper gif of a TooAngel's room.. However, from experience I can say that TooAngel is a very effective bot. In particular, the ability for TooAngel rooms to quickly and dependably grow back after being sacked is downright impressive. If you want to eradicate TooAngel, you have to be sure to take down every room, or it will grow back bigger and stronger.
+
+## bonzAI
+This is my own humble entry into the tournament. I started writing bonzAI with the goal of complete automation and the tournament has given that new life.
+
+![bonzai](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botArena-bonzai1.gif)
+
+bonzAI still does not have automatic room-raiding, so the best it can hope for right now is to be hard to take down. To prepare for this tournament I've made quite a few upgrades, it can now choose and claim new rooms automatically. Here is a map that it is using to rate rooms for their claimworthiness:
+
+![roomPlanter](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-plantRoom.gif)
+
+Hopefully complete automation will not be far away and bonzAI will be a bot worth wagering on.
+
+## KasamiBot
+Kasami is a relatively new name among Screeps botters, but it is already clear that it can go toe-to-toe with the ones that have been around longer.
+
+![kasamibot](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botArena-kasami.gif)
+
+
 
 ![battlebots](https://media.giphy.com/media/s0kO9h9RQ9r20/giphy.gif)
