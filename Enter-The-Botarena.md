@@ -31,14 +31,14 @@ bonzAI still does not have automatic room-raiding, so the best it can hope for r
 
 ![roomPlanter](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-plantRoom.gif)
 
-Hopefully complete automation will not be far away and bonzAI will be a bot worth betting on.
+Hopefully complete automation will not be far away and bonzAI will be a bot worth betting on. Soon I'll be releasing a fully automated bot that is easy to load up as an opponent on your private server.
 
 ## KasamiBot
 Kasami is a relatively new name among Screeps botters, but it is already clear that it can go toe-to-toe with the ones that have been around longer.
 
 ![kasamibot](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botArena-kasami.gif)
 
-KasamiBot has a very solid economy. It was one of the first to start claiming new rooms, and it also appears to have a very effective room-choosing algorithm.
+KasamiBot has a very solid economy. It was one of the first to start claiming new rooms, and it also appears to have a very effective room-choosing algorithm. Kasami is working on publishing his bot so that can be easily loaded as an opponent on your private server.
 
 Here is KasamiBot defending a remote harvest room from the bonzonian scourge:
 
