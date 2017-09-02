@@ -4,7 +4,7 @@ The Botarena ([#botarena](https://screeps.slack.com/messages/C6N0AHRNE/) on slac
 
 The tournament is hosted on a private server that features extremely fast tick rates. Starting out, the ticks tend to be about 5 per second. You can see hiryus' creeps scooting around the room:
 
-![battlebots](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botarena-hiryus.gif)
+![battlebots](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/screeps-botarena-hiryus2.gif)
 
 The fast tick times makes the tournament quite a spectacle. It only takes about an hour for the first 20k ticks. In less than 24 hours, AIs can have several rooms, some of them at RCL8. Even after things are in full swing the tick rates are quite high, still about 2-3 ticks per second. This makes it possible for tournaments to play out in a matter of days.
 
