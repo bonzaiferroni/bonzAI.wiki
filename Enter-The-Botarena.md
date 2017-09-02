@@ -53,7 +53,7 @@ The above gif doesn't come anywhere close to showing the devastating potential o
 
 At the moment, ZeSwarm shines the brightest during the early stages of the round. It doesn't yet have the economy to leverage that early advantage, although I'm sure it will only get better.
 
-# Join Us
+# Join In
 The home of the Botarena community is the [#botarena](https://screeps.slack.com/messages/C6N0AHRNE/) channel on the official screeps slack. Whether your interest is spectating or participating or both, there should be an opportunity. They have yet to work out the details, but there is talk of having multiple tiers with different contestants in each. Players who are fairly new to automation or do not yet have everything automated will be able to join a tier that is easier-going.
 
 I can personally say that an automation-only arena brings a very different feel to writing code for Screeps. At least for myself, it feels like the way it was meant to be played: filtering out the human factor as much as possible so you are left with only efficient, emotionless carnage.
