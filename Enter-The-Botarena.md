@@ -20,7 +20,7 @@ TooAngel is probably the most established name in bottery, and for good reason. 
 
 ![TooAngel](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/TooAngel.png)
 
-Unfortunately I don't have a proper gif of a TooAngel's room.. However, from experience I can say that TooAngel is a very effective bot. In particular, the ability for TooAngel rooms to quickly and dependably grow back after being sacked is downright impressive. If you want to eradicate TooAngel, you have to be sure to take down every room, or it will grow back bigger and stronger.
+Unfortunately I don't have a proper gif of a TooAngel's room. However, from experience I can say that TooAngel is a very effective bot. In particular, the ability for TooAngel rooms to quickly and dependably grow back after being sacked is downright impressive. If you want to eradicate TooAngel, you have to be sure to take down every room, or it will grow back bigger and stronger.
 
 ## bonzAI
 This is my own humble entry into the tournament. I started writing bonzAI with the goal of complete automation and the tournament has given that new life.
