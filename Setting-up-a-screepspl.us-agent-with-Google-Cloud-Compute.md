@@ -22,9 +22,8 @@ npm install
 cp config.js.sample config.js
 nano config.js
 ```
-8. Add a startup-script so that your VM will run your app while you are not logged in. Go back to the cloud compute interface and `edit` your VM. Scroll down to `custom metadata` and add a new entry. In the left field put `startup-script` and in the right field paste the following:
+8. Start the agent running in another thread so that it continues after you log out of the SSH session:
 ```
-#! /bin/bash
 screen -d -m -S screeps node node-agent/app.js
 ```
 9. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
