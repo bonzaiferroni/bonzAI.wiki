@@ -17,10 +17,10 @@ git clone https://github.com/ScreepsPlus/node-agent.git
 ```
 npm install
 ```
-7. Log in to screepspl.us and get your token
-8. Use vim to edit config.js
+7. Log in to screepspl.us and get your token, make a copy of `config.js.sample` and use nano to edit `config.js`
 ```
-vi config.js
+cp config.js.sample config.js
+nano config.js
 ```
 9. Press `i` to change to insert mode, update the file with your token and remove the line that defines it as a sample file. Press `esc` to exit insert mode. Enter the command `:wq` to save and exit. `:q!` will exit without saving.
 10. Tell node to continue running in another thread after you've logged out
