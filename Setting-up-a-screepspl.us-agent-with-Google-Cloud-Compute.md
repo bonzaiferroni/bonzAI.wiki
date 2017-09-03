@@ -22,10 +22,9 @@ npm install
 cp config.js.sample config.js
 nano config.js
 ```
-9. Press `i` to change to insert mode, update the file with your token and remove the line that defines it as a sample file. Press `esc` to exit insert mode. Enter the command `:wq` to save and exit. `:q!` will exit without saving.
-10. Tell node to continue running in another thread after you've logged out
+8. Tell node to continue running in another thread after you've logged out
 ```
 screen -d -m -S screeps node node-agent/app.js
 ```
-11. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
-12. Support this excellent service and its author with patreon! https://www.patreon.com/ags131
+9. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
+10. Support this excellent service and its author with patreon! https://www.patreon.com/ags131
