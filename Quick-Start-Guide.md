@@ -1,8 +1,14 @@
 > **DISCLAIMER**: This document is a work in progress. It is being written by [Jeb](https://github.com/joneboyd) with input from [bonzaiferroni](https://github.com/bonzaiferroni). The intention of this guide is to provide all the needed information to download, build, and implement the [bonzAI](https://github.com/bonzaiferroni/bonzAI) bot on official and private [Screeps](http://www.screeps.com) servers. If you have any feedback, please direct message [Jeb](https://screeps.slack.com/messages/@jeb) on Slack.
 
 # Download and build bonzAI
-The first steps to using bonzAI on the official or private Screeps servers is to download and build the code. You will need git, Node.js, and npm installed in your environment.
+The first steps to using bonzAI on the official or private Screeps servers is to download and build the code. To do this you'll need git, Node.js, npm, and several dependencies installed. You can then build and upload bonzAI to your local computer or official servers by following these steps.
 
 ### git, Node.js, and npm
-Download and install **git** in Windows, Mac OS X, and Linux [here](https://git-scm.com/downloads).  
-Download and install **Node.js** and **npm** in Windows, Mac OS X, and Linux [here](https://nodejs.org/en/download/package-manager).
+1. Download and install **git** for Windows, Mac OS X, and Linux [here](https://git-scm.com/downloads).
+2. Download and install **Node.js** and **npm** for Windows, Mac OS X, and Linux [here](https://nodejs.org/en/download/package-manager).
+
+### bonzAI and dependencies
+3. Open a command-line interpreter.
+  * Windows: Click Start and search for **command prompt**.
+  * Mac OS X: Click Spotlight and search for **terminal**.
+  * Linux: Press **CTRL** + **ALT** + **T** to launch**terminal**.
