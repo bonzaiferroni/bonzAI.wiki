@@ -1,4 +1,4 @@
-If you are using the Grafana service from screepspl.us, there is a cheap and easy solution for running the agent remotely. I use the [Compute Engine](https://cloud.google.com/compute/) from Google Cloud Platform and it only costs about 35 cents a month. Here is how you can set it up.
+If you are using the Grafana service from screepspl.us, there is a free and easy solution for running the agent remotely. I use the [Compute Engine](https://cloud.google.com/compute/) from Google Cloud Platform. After setting up your account, here is what you can do to start the agent:
 
 1. Create an instance with google cloud compute, least expensive machine will work. I used `micro` with a Debian boot disk. I used all the default settings.
 2. Once your machine is ready to use, start an SSH session. I just used the browser window. (VM instances -> Remote Access -> SSH -> Open in browser window)
