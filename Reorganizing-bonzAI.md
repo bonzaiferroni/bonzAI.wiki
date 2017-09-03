@@ -13,12 +13,14 @@ As a result, my import list tends to be fairly long for each file. I've tried to
 
 One solution would be to just assign all these modules/helpers as a reference to my top level object, as I've already started to do. Something like this:
 
+```
 root.empire	-> empire and all its submodules
 root.pos 	-> PosHelper
 root.matrix	-> MatrixHelper
 root.creep	-> CreepHelper
 root.traveler 	-> Traveler
 etc.
+```
 
 As a result, nearly every file would import my `root` object, even some of the modules/helpers that get assigned to it. This would certainly clean up my imports and to me it feels like a cleaner way to organize the codebase. I'm not sure sure if commonJS will have an easier time resolving this organization or not, but I suspect it will.
 
