@@ -4,5 +4,5 @@
 The first steps to using bonzAI on the official or private Screeps servers is to download and build the code. You will need git, Node.js, and npm installed in your environment.
 
 ### git, Node.js, and npm
-Download and install **git** in Windows, Mac OS X, and Linux [here](https://git-scm.com/downloads).
+Download and install **git** in Windows, Mac OS X, and Linux [here](https://git-scm.com/downloads).  
 Download and install **Node.js** and **npm** in Windows, Mac OS X, and Linux [here](https://nodejs.org/en/download/package-manager).
