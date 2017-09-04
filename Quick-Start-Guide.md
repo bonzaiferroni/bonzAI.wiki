@@ -34,7 +34,9 @@ Placing a `control_opName` flag will allow you to manually find a layout of your
 
 There are three types of layouts: **quad**, **flex**, and **custom**. You can see a **quad** layout in the example below. A **flex** layout allows structures to be moved to fit in tight spaces. A **custom** layout is just like it sounds, allowing you to manually place all structures.
 
-X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. The below example is a **quad** layout with a rotation of 0. A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
+X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. The below example is a **quad** layout with a rotation of 0.
+
+A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
 
 ![Rotation 0](http://i.imgur.com/lpFPc1s.png)
 
