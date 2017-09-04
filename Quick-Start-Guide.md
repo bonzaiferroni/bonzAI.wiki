@@ -31,3 +31,5 @@ bonzAI will handle most of the needs of your rooms. All you need to do is place 
 Placing a `layout_opName` will allow bonzAI to automatically find and use a layout best suited to the space in the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and start working.
 
 You can manually control the layout instead by placing a `control_opName` flag instead, then typing `opName.setLayout(X, Y, Z, "type")` at the console, which will store in memory a layout of your choosing. X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. See below for examples:
+
+![Rotation 0](http://i.imgur.com/lpFPc1s.png)
