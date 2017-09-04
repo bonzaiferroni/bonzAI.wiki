@@ -16,8 +16,6 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 8. `cp config.sample.json config.json` to create a new config.json file.
 9. Open a text editor (e.g. notepad, vim) and edit the new config.json file.
 
-> Most of the config options are self-explanatory. You can change `"bundle:"` to `true` to create a single file of bonzAI in the ../dist/dev directory.
-
 ### Build and upload bonzAI
 10. `npm uninstall typescript` to uninstall the latest version of TypeScript.
 11. `npm install typescript@2.3.1` to install version 2.3.1 of TypeScript.
@@ -25,3 +23,6 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 13. `gulp copyLocal` to build and store bonzAI on your local computer.
 
 > Some users have reported build issues with the version of TypeScript they may have installed, which is why steps 10-11 have been added to this guide. We're working to fix this issue so those steps aren't needed.
+
+# Using bonzAI on official servers
+bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonzAI/wiki/A-bonzAI-Story:-Prologue), a collaborative project for and by members of [thunderkittens](http://www.leagueofautomatednations.com/a/thunderkittens). At some point KCLUB became bonzAI and was released publicly, intended to be a fully automated AI bot for use on private servers. It is still used by some members of thunderkittens, will be featured in an upcoming [botarena](https://github.com/bonzaiferroni/bonzAI/wiki/Enter-The-Botarena), and is being used by more players on official servers.
