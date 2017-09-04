@@ -16,18 +16,18 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 8. `cp config.sample.json config.json` to create a new config.json file.
 9. Open a text editor (e.g. notepad, vim) and edit the new config.json file.
     {
-  "user": {
-    "email": "your@emailaddress.com",
-    "password": "yourpassword123"
-  },
-  "localPath": "../screeps/bonzAI/temp",
-  "defaultTarget": "dev",
-  "targets": {
-    "dev": {
-      "branch": "default",
-      "bundle": true,
-      "lint": false,
-      "lintRequired": false
+      "user": {
+        "email": "your@emailaddress.com",
+        "password": "yourpassword123"
+      },
+      "localPath": "../screeps/bonzAI/temp",
+      "defaultTarget": "dev",
+      "targets": {
+        "dev": {
+          "branch": "default",
+          "bundle": true,
+          "lint": false,
+          "lintRequired": false
     },
     "prod": {
       "branch": "default",
