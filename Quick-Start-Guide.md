@@ -30,18 +30,18 @@ bonzAI will handle most of the needs of your rooms. All you need to do is place 
 
 Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and continue working.
 
-Placing a `control_opName` flag will allow you to manually find a layout of your choosing. You select a layout by typing `opName.setLayout(X, Y, Z, "type")` at the console, which will store in memory a layout of your choosing.
+Placing a `control_opName` flag will allow you to manually find a layout of your choosing. You choose a layout by typing `opName.setLayout(X, Y, Z, "type")` at the console. There are three types of layouts: **quad**, **flex**, and **custom**.
 
-There are three types of layouts: **quad**, **flex**, and **custom**. You can see a **quad** layout in the example below. A **flex** layout allows structures to be moved to fit in tight spaces. A **custom** layout is just like it sounds, allowing you to manually place all structures.
+You can see a **quad** layout in the example below. A **flex** layout allows structures to be moved to fit in tight spaces. A **custom** layout is just like it sounds, allowing you to manually place all structures.
 
-X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. See below for an example of a **quad** layout with a rotation of 0. A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
+X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. The below example is a **quad** layout with a rotation of 0. A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
 
 ![Rotation 0](http://i.imgur.com/lpFPc1s.png)
 
 ### Expanding for more energy
 At some point you will need more energy than your new room can give. You can start a miningOp in a nearby room by placing a `mining_opName` flag in an adjacent room.
 
-It is suggested that `mining_opName` match your `control_opName` but with a number appended to the `opName`. This will allow you multiple miningOps for one controlOp (e.g. `mining_test1`, `mining_test2`).
+It is recommended that `mining_opName` match the naming scheme of your `control_opName`, but with a number appended to the `opName`. This will allow you multiple miningOps for one controlOp (e.g. `mining_test1`, `mining_test2`).
 
 When your room gets to RCL7 or higher, you can start mining source keeper rooms, which are those rooms at the center of each sector. You can do this in the same way by using `keeper_opName` instead.
 
