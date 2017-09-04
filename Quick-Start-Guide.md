@@ -25,7 +25,7 @@ bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonz
 
 > **WARNING**: bonzAI is a very powerful, fully automated bot. [bonzaiferroni](https://github.com/bonzaiferroni) has requested it not be used this way on the official server. Failure to adhere to this will not only go against the wishes of the developer, but will in turn cause your creeps to wreak havoc on some unprepared neighbors in the game. This will lead to you being targeted by other players and alliances, and will likely result in your being wiped over and over again. Take heed and run the following command in the console to prevent this from happening: `Memory.playerConfig.manual == true`
 
-### Starting a new room
+### Spawning your first room
 bonzAI will handle most of the needs of your rooms. All you need to do is place your first spawn and a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
 
 Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room automatically, then replacing that flag with a `control_opName` flag and continue working.
@@ -40,7 +40,7 @@ A rotation of 2 would place the nuke at the top instead, so a rotation of 1 woul
 
 ![Rotation 0](http://i.imgur.com/lpFPc1s.png)
 
-### Expanding for more energy
+### Mining a remote room
 At some point you will need more energy than your new room can give. You can start a miningOp in a nearby room by placing a `mining_opName` flag in an adjacent room.
 
 It is recommended that `mining_opName` have a number appended to `opName`, allowing multiple miningOps per controlOp (e.g. `mining_test1`, `mining_test2`).
