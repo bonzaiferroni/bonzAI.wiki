@@ -47,7 +47,7 @@ It is recommended that `mining_opName` match the naming scheme of your `control_
 
 When your room gets to RCL7 or higher, you can start mining source keeper rooms, which are those rooms at the center of each sector. You can do this in the same way by using `keeper_opName` instead.
 
-You will need to start a miningOp or keeperOp as soon as possible, though be careful not to start one too soon or have too many at once, else your demand (spawns) won't be able to keep up with the supply (energy).
+You will need to start a miningOp or keeperOp as soon as possible, though be careful not to start one too soon or have too many at once, else your spawns won't be able to keep up with their supply and demand.
 
 ### Claiming a new room
 This section is coming soon...
