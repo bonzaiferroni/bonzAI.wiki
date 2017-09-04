@@ -32,8 +32,8 @@ Placing a `layout_opName` flag will allow bonzAI to automatically find a layout 
 
 Placing a `control_opName` flag will allow you to manually find a layout of your choosing. You select a layout by typing `opName.setLayout(X, Y, Z, "type")` at the console, which will store in memory a layout of your choosing.
 
+There are three types of layout: **quad**, **flex**, and **custom**. You can see a **quad** layout in the example below. A **flex** layout would move structures around to fit in tight spaces. A **custom** layout is just like it sounds, allowing you to manually place all structures.
+
 X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. See below for an example of a **quad** layout with a rotation of 0. A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
 
 ![Rotation 0](http://i.imgur.com/lpFPc1s.png)
-
-A **flex** layout would be similar to a **quad** layout, but would move structures around to fit in tight spaces. A **custom** layout is just like it sounds, allowing you to manually place all structures. For all types, if a structure is destroyed by an attacker, bonzAI will rebuild it where it was previously built.
