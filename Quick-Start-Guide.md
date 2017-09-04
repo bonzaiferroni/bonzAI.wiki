@@ -28,7 +28,7 @@ bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonz
 ### Starting a new room
 bonzAI will handle most of the needs of your rooms. All you need to do is place your first spawn and a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
 
-Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and continue working.
+Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room automatically, then replacing that flag with a `control_opName` flag and continue working.
 
 Placing a `control_opName` flag will allow you to manually find a layout of your choosing. You choose a layout by typing `opName.setLayout(X, Y, Z, "type")` at the console.
 
