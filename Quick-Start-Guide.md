@@ -21,3 +21,5 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 11. `npm install typescript@2.3.1` to install version 2.3.1 of TypeScript.
 12. `gulp build` to build and upload bonzAI to the official server.  
 13. `gulp copyLocal` to build and store bonzAI on your local computer.
+
+> Some users have reported build issues with the version of TypeScript they may have installed, which is why steps 10-11 have been added to this guide. We're working to fix this issue so those steps aren't needed.
