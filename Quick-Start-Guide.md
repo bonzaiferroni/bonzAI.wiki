@@ -45,9 +45,13 @@ At some point you will need more energy than your new room can give. You can sta
 
 It is recommended that `mining_opName` have a number appended to `opName`, allowing multiple miningOps per controlOp (e.g. `mining_test1`, `mining_test2`).
 
-When your room gets to RCL7 or higher, you can start mining source keeper rooms, which are those rooms at the center of each sector. You can do this in the same way by using `keeper_opName` instead.
+When your room gets to RCL7 or higher, you can start mining source keeper rooms. You can do this in the same way by using `keeper_opName` instead.
 
 You will need to start a miningOp or keeperOp as soon as possible, though be careful not to start one too soon or have too many at once, else your spawns won't keep up with supply and demand.
 
 ### Claiming a new room
-This section is coming soon...
+Claiming a new room is as simple as creating a new `control_opName` or `layout_opName` in the room you want to claim. bonzAI should automatically find the nearest owned room to spawn from.
+
+Once a layout is chosen, either automatically using a layoutOp flag or manually using a controlOp flag, bonzAI will build the needed structures including the first spawn.
+
+If you want to control which room is used to spawn the claimers and such, you could create a `spawn_opName` flag in that room using the `opName` of the new room.
