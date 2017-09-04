@@ -28,9 +28,9 @@ bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonz
 ### Spawning in your first room
 bonzAI will handle most of the needs of your rooms. All you need to do is place your first spawn and a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
 
-Placing a `layout_opName` will allow bonzAI to automatically find and use a layout best suited to the space in the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and continue working.
+Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and continue working.
 
-You can manually control the layout instead by placing a `control_opName` flag instead, then typing `opName.setLayout(X, Y, Z, "type")` at the console, which will store in memory a layout of your choosing.
+Placing a `control_opName` flag will allow you to manually find a layout of your choosing. You select a layout by typing `opName.setLayout(X, Y, Z, "type")` at the console, which will store in memory a layout of your choosing.
 
 X and Y are the coordinates for the center of the layout, and Z is the rotation for the layout. See below for an example of a **quad** layout with a rotation of 0. A rotation of 2 would place the nuke at the top instead, so a rotation of 1 would have the nuke on the left, and a rotation of 3 would have the nuke on the right.
 
