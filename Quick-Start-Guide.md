@@ -43,7 +43,7 @@ A rotation of 2 would place the nuke at the top instead, so a rotation of 1 woul
 ### Expanding for more energy
 At some point you will need more energy than your new room can give. You can start a miningOp in a nearby room by placing a `mining_opName` flag in an adjacent room.
 
-It is recommended that `mining_opName` match the naming scheme of your `control_opName`, but with a number appended to the `opName`, allowing multiple miningOps (e.g. `mining_test1`, `mining_test2`).
+It is recommended that `mining_opName` have a number appended to `opName`, allowing multiple miningOps per controlOp (e.g. `mining_test1`, `mining_test2`).
 
 When your room gets to RCL7 or higher, you can start mining source keeper rooms, which are those rooms at the center of each sector. You can do this in the same way by using `keeper_opName` instead.
 
