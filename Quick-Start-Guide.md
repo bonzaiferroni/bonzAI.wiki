@@ -19,3 +19,5 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 ### Build and upload bonzAI
 10a. `gulp build` to build and upload bonzAI to the official server.  
 10b. `gulp copyLocal` to build and store bonzAI on your local computer.
+
+> Some users have reported build errors due to TypeScript. If `gulp build` or `gulp copyLocal` give an error, try the following steps and try again. If you're still having difficulty, send a direct message to [Jeb](https://screeps.slack.com/messages/@jeb) on Slack.
