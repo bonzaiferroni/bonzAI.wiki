@@ -54,4 +54,4 @@ Claiming a new room is as simple as creating a new `control_opName` or `layout_o
 
 Once a layout is chosen, either automatically using a layoutOp flag or manually using a controlOp flag, bonzAI will build the needed structures including the first spawn.
 
-If you want to control which room is used to spawn the claimers and such, you could create a `spawn_opName` flag in that room using the `opName` of the new room.
+If you want to control which room is used to spawn the claimers and such, you could create a `opName_spawn` flag in that room using the `opName` of the new room.
