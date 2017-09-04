@@ -16,5 +16,6 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 8. `cp config.sample.json config.json` to create a new config.json file.
 9. Open a text editor (e.g. notepad, vim) and edit the new config.json file.
 
-### Build and upload `main.js`
-10. `gulp build` to build and upload bonzAI to the official Screeps server.
+### Build and upload bonzAI
+10a. `gulp build` to build and upload bonzAI to the official server.
+10b. `gulp copyLocal` to build and store bonzAI on your local computer.
