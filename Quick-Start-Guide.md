@@ -42,3 +42,5 @@ X and Y are the coordinates for the center of the layout, and Z is the rotation 
 At some point you will need more energy than your new room can give. You can start a miningOp in a nearby room by placing a `mining_opName` flag in an adjacent room.
 
 It is suggested that `mining_opName` match your `control_opName` but with a number appended to the `opName`. This will allow you multiple miningOps for one controlOp (e.g. `mining_test1`, `mining_test2`).
+
+When your room gets to RCL7 or higher, you can start mining source keeper rooms, which are those rooms at the center of each sector. You can do this the same way, but using `keeper_opName` instead.
