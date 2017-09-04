@@ -16,7 +16,28 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 8. `cp config.sample.json config.json` to create a new config.json file.
 9. Open a text editor (e.g. notepad, vim) and edit the new config.json file.
 
-    test  test  testestest
+`{`
+  `"user": {`
+    `"email": "your@email.com",`
+    `"password": "yourpassword123"`
+  `},`
+  `"localPath": "/home/user/screeps/bonzAI/temp",`
+  `"defaultTarget": "dev",`
+  `"targets": {`
+    `"dev": {`
+      `"branch": "default",`
+      `"bundle": false,`
+      `"lint": false,`
+      `"lintRequired": false`
+    `},`
+    `"prod": {`
+      `"branch": "default",`
+      `"bundle": false,`
+      `"lint": false,`
+      `"lintRequired": false`
+    `}`
+  `}`
+`}`
 
 ### Build and upload bonzAI
 10. `npm uninstall typescript` to uninstall the latest version of TypeScript.
