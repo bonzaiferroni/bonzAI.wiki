@@ -20,12 +20,12 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 12. `gulp build` to build and upload bonzAI to the official server.  
 13. `gulp copyLocal` to build and store bonzAI on your local computer.
 
-# Using bonzAI on official servers
+# Implement bonzAI on official servers
 bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonzAI/wiki/A-bonzAI-Story:-Prologue), a collaborative project by and for members of [thunderkittens](http://www.leagueofautomatednations.com/a/thunderkittens). At one point KCLUB became bonzAI and was released publicly, intended to be used as a fully automated bot for use on private servers. It is still used by some members of thunderkittens, will be featured in an upcoming [botarena](https://github.com/bonzaiferroni/bonzAI/wiki/Enter-The-Botarena), and is being used by more players on the official server. The next section will show you the basics of using bonzAI.
 
 > **WARNING**: bonzAI is a very powerful, fully automated bot. [bonzaiferroni](https://github.com/bonzaiferroni) has requested it not be used this way on the official server. Failure to adhere to this will not only go against the wishes of the developer, but will in turn cause your creeps to wreak havoc on some unprepared neighbors in the game. This will lead to you being targeted by other players and alliances, and will likely result in your being wiped over and over again. Take heed and run the following command in the console to prevent this from happening: `Memory.playerConfig.manual == true`
 
-### Spawning in your first room
+### Spawning with `controlOp`
 bonzAI will handle most of the needs of your rooms. All you need to do is place your first spawn and a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
 
 Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room. After a layout is selected, bonzAI will replace that flag with a `control_opName` flag and continue working.
@@ -38,5 +38,7 @@ X and Y are the coordinates for the center of the layout, and Z is the rotation 
 
 ![Rotation 0](http://i.imgur.com/lpFPc1s.png)
 
-### Expanding with a miningOp
-This section is coming soon...
+### Expanding with a `miningOp`
+At some point you will need more energy than your new room can give. You can start a miningOp in a nearby room by placing a `mining_opName` flag in an adjacent room.
+
+It is suggested that `mining_opName` match your `control_opName` but with a number appended to the `opName`. This will allow you multiple miningOps for one controlOp (e.g. `mining_test1`, `mining_test2`).
