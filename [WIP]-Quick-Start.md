@@ -26,7 +26,7 @@ bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonz
 > **WARNING**: bonzAI is a very powerful, fully automated bot. [bonzaiferroni](https://github.com/bonzaiferroni) has requested it not be used this way on the official server. Failure to adhere to this will not only go against the wishes of the developer, but will in turn cause your creeps to wreak havoc on some unprepared neighbors in the game. This will lead to you being targeted by other players and alliances, and will likely result in your being wiped over and over again. Take heed and run the following command in the console to prevent this from happening: `Memory.playerConfig.manual == true`
 
 ### Spawning your first room
-bonzAI will handle most of the needs of your rooms. All you need to do is place your first spawn and a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
+bonzAI will handle most of the needs of your rooms. All you need to do is place a `control_opName` or `layout_opName` flag, where `opName` is a unique name for that operation.
 
 Placing a `layout_opName` flag will allow bonzAI to automatically find a layout best suited to the room automatically, then replacing that flag with a `control_opName` flag and continue working.
 
@@ -52,6 +52,6 @@ You will need to start a miningOp or keeperOp as soon as possible, though be car
 ### Claiming a new room
 Claiming a new room is as simple as creating a new `control_opName` or `layout_opName` in the room you want to claim. bonzAI should automatically find the nearest owned room to spawn from.
 
-Once a layout is chosen, either automatically using a layoutOp flag or manually using a controlOp flag, bonzAI will build the needed structures including the first spawn.
+Once a layout is chosen, either automatically using a layoutOp flag or manually using a controlOp flag, bonzAI will place the needed structures including the first spawn.
 
 If you want to control which room is used to spawn the claimers and such, you could create a `opName_spawn` flag in that room using the `opName` of the new room.
