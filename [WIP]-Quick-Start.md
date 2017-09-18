@@ -17,8 +17,8 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 9. Open a text editor (e.g. notepad, vim) and edit the new config.json file.
 
 ### Build and upload bonzAI
-12. npm uninstall typescript
-13. npm install typescript@2.3.1
+12. `npm uninstall typescript`
+13. `npm install typescript@2.3.1`
 14. `gulp build` to build and upload bonzAI to the official server.  
 15. `gulp copyLocal` to build and store bonzAI on your local computer.
 
