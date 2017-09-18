@@ -20,6 +20,11 @@ The first steps to using bonzAI on the official or private Screeps servers is to
 12. `gulp build` to build and upload bonzAI to the official server.  
 13. `gulp copyLocal` to build and store bonzAI on your local computer.
 
+> If you receive a build error, it is likely due to the Typescript version being used to build. Please do the following and try building again. If you still have issues, let us know on the Screeps Slack.
+
+> npm uninstall typescript
+> npm install typescript@2.3.1
+
 # Implement bonzAI on official servers
 bonzAI was originally developed as [KCLUB](https://github.com/bonzaiferroni/bonzAI/wiki/A-bonzAI-Story:-Prologue), a collaborative project by and for members of [thunderkittens](http://www.leagueofautomatednations.com/a/thunderkittens). At one point KCLUB became bonzAI and was released publicly, intended to be used as a fully automated bot for use on private servers. It is still used by some members of thunderkittens, will be featured in an upcoming [botarena](https://github.com/bonzaiferroni/bonzAI/wiki/Enter-The-Botarena), and is being used by more players on the official server. The next section will show you the basics of using bonzAI.
 
