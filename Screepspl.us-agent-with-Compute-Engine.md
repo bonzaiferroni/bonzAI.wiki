@@ -19,9 +19,13 @@ npm install
 cp config.js.sample config.js
 nano config.js
 ```
-6. Start the agent running in another thread so that it continues after you log out of the SSH session:
+6. Test to make sure the service is running as expected.
+```
+node app.js
+```
+7. Start the agent running in another thread so that it continues after you log out of the SSH session:
 ```
 screen -d -m -S screeps node app.js
 ```
-7. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
-8. Support this excellent service and its author with patreon! https://www.patreon.com/ags131
+8. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
+9. Support this excellent service and its author with patreon! https://www.patreon.com/ags131
