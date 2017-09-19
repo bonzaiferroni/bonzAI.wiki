@@ -21,7 +21,7 @@ nano config.js
 ```
 6. Start the agent running in another thread so that it continues after you log out of the SSH session:
 ```
-screen -d -m -S screeps node node-agent/app.js
+screen -d -m -S screeps node app.js
 ```
 7. Complete the instructions at https://screepspl.us/agent to set up your screeps codebase.
 8. Support this excellent service and its author with patreon! https://www.patreon.com/ags131
