@@ -5,7 +5,7 @@ If you are using the Grafana service from screepspl.us, there is a free and easy
 3. Install git and nodejs
 ```
 sudo apt-get install -y git
-curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 4. Clone the screepspl.us agent and install
@@ -19,10 +19,11 @@ npm install
 cp config.js.sample config.js
 nano config.js
 ```
-6. Test to make sure the service is running as expected.
+6. Test to make sure the service is running as expected. (If you get a TypeError and selected memory.stats in your config, make sure you've defined Memory.stats ingame)
 ```
 node app.js
 ```
+
 7. Start the agent running in another thread so that it continues after you log out of the SSH session:
 ```
 screen -d -m -S screeps node app.js
